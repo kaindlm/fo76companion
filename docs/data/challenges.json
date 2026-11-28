@@ -1,50 +1,50 @@
 {
- "updated": "2026-11-28T03:46:51.658296+00:00",
+ "updated": "2026-11-28T22:53:34.993305+00:00",
  "daily": {
-  "period_start": "2026-11-27T12:00:00-05:00",
-  "resets_at": "2026-11-28T12:00:00-05:00",
+  "period_start": "2026-11-28T12:00:00-05:00",
+  "resets_at": "2026-11-29T12:00:00-05:00",
   "items": [
    {
-    "id": "ba9f49582a8a",
-    "title": "Eat Pre-war Food",
-    "detail": "Eat any qualifying Pre-war Food such as BlamCo Mac and Cheese or Dandy Boy Apples.",
-    "score": 250
+    "id": "a49e72e0f53d",
+    "title": "Kill an Enemy in the Ash Heap Region",
+    "detail": "Fast travel to Camden Park where many Scorched spawn.",
+    "score": 5
    },
    {
-    "id": "f9cff664f1d6",
-    "title": "Build a Decoration in a Shelter in Free Cam",
-    "detail": "Enter your shelter, open build menu, toggle free cam, place a decoration in the Decorations category, then scrap it.",
-    "score": 250
+    "id": "492dca4f5495",
+    "title": "Collect Soap",
+    "detail": "Find soap at The Whitespring Resort in the red brick building behind the main building, or collect from a Whitespring Robo Butler Collectron.",
+    "score": null
    },
    {
-    "id": "30e6d53925d6",
-    "title": "Eat a Plant-based Meal",
-    "detail": "Cook Corn Soup at a Cooking Station and consume it.",
-    "score": 250
+    "id": "9628573bfaec",
+    "title": "Collect any flavor of Nuka-Cola",
+    "detail": "Collect from a Nuka-Cola Collectron Station if available.",
+    "score": null
    },
    {
-    "id": "feb8faad92b4",
-    "title": "Harvest a Wild Plant or Fungi",
-    "detail": "Harvest plants or fungi from the wild or from farms such as Silva Homestead.",
-    "score": 250
+    "id": "be646a7f7f8c",
+    "title": "Complete a Mutated Public Event",
+    "detail": "Look for green hexagon icons with DNA strands on the map.",
+    "score": null
    },
    {
-    "id": "a270a2c6d5e5",
-    "title": "Kill a Creature while in a Team",
-    "detail": "Join or create a team, then kill creatures such as Scorched.",
-    "score": 250
+    "id": "81f5122b79a5",
+    "title": "Craft Ammo at a Workbench",
+    "detail": "Use a Tinker's Workbench at your C.A.M.P. or public locations like The Whitespring Resort.",
+    "score": 50
    },
    {
-    "id": "32fa0c4b9dc2",
-    "title": "Kill a Pint-Sized Phantom during an Infestation while on a Team",
-    "detail": "Join a team and kill Pint-Sized Phantoms (masked cultists) inside an Infestation hotspot.",
-    "score": 250
+    "id": "552236e07671",
+    "title": "Kill a Mutated Enemy",
+    "detail": "Join a Mutated Public Event marked with a green hexagon and DNA strand on the map.",
+    "score": 10
    },
    {
-    "id": "693d9735ebdc",
-    "title": "Kill an Enemy with a Sharp or Piercing Weapon during a Grunt Hunt",
-    "detail": "Pick up a Grunt Hunt bounty at Highway Town, then kill enemies with a melee weapon like Combat Knife or Fire Axe.",
-    "score": 250
+    "id": "4c15cdb8db14",
+    "title": "Kill an Enemy during an Infestation while on a Team",
+    "detail": "Form or join a team, then find and clear enemies in an Infestation hotspot.",
+    "score": 3
    }
   ]
  },
@@ -55,56 +55,56 @@
    {
     "id": "1e0c7e29bfa9",
     "title": "Build a Decoration in a Shelter",
-    "detail": "Enter your shelter, access the build menu, select Decorations category, and place any decoration.",
-    "score": 1500
+    "detail": "Enter your C.A.M.P. shelter and place any decoration from the Decorations category.",
+    "score": 15
    },
    {
     "id": "3b0fac3d872d",
     "title": "Buy an item from or Sell an item to another Player",
-    "detail": "Visit another player's C.A.M.P. and buy or sell an item at their vendor.",
-    "score": 1500
+    "detail": "Visit another player's C.A.M.P. vendor and complete a transaction.",
+    "score": 15
    },
    {
     "id": "f581455e3f28",
     "title": "Collect Caps",
-    "detail": "Collect 2500 Caps from loot, containers, or by selling items to vendors.",
-    "score": 1500
+    "detail": "Sell weapons, junk, chems, or food to vendors for the fastest method.",
+    "score": 2500
    },
    {
     "id": "7574c0650f36",
     "title": "Complete an Event or Activity",
-    "detail": "Complete 3 public events or activities.",
-    "score": 1500
+    "detail": "Join any public event or activity available on the map.",
+    "score": 3
    },
    {
     "id": "7ff6d395fa1c",
     "title": "Complete an Infestation",
-    "detail": "Complete 3 Infestations by clearing the marked hotspots.",
-    "score": 1500
+    "detail": "Find an Infestation hotspot on the map and defeat all enemies to completion.",
+    "score": null
    },
    {
     "id": "85c05a6a3d14",
     "title": "Kill The Reborn Pint-Sized Slasher",
-    "detail": "Start a Head Hunt at Highway Town and defeat the Reborn Pint-Sized Slasher that appears as a legendary phantom.",
-    "score": 1500
-   },
-   {
-    "id": "62aa30b3dbba",
-    "title": "Kill a Mutated Enemy",
-    "detail": "Kill 30 mutated enemies during Mutated Public Events or Daily Ops.",
-    "score": 1500
-   },
-   {
-    "id": "56e252140249",
-    "title": "Kill a Pint-Sized Phantom during an Infestation",
-    "detail": "Kill 20 Pint-Sized Phantoms inside Infestation hotspots.",
-    "score": 1500
+    "detail": "Start a Head Hunt at Highway Town using a wanted poster, then defeat the Slasher.",
+    "score": 1
    },
    {
     "id": "ff1bd233d019",
     "title": "Kill a Legendary Creature",
-    "detail": "Kill 5 Legendary creatures such as Legendary wolves from Leader of the Pack events.",
-    "score": 1500
+    "detail": "Join events like Leader of the Pack, Radiation Rumble, or Uranium Fever to find legendary enemies.",
+    "score": 5
+   },
+   {
+    "id": "56e252140249",
+    "title": "Kill a Pint-Sized Phantom during an Infestation",
+    "detail": "Find Phantoms inside an Infestation hotspot and defeat them.",
+    "score": 20
+   },
+   {
+    "id": "62aa30b3dbba",
+    "title": "Kill a Mutated Enemy",
+    "detail": "Find mutated enemies in Mutated Public Events or Daily Ops.",
+    "score": 30
    }
   ]
  },
@@ -112,10 +112,10 @@
   {
    "id": "a03a0ac660a1",
    "name": "Mutated Public Events",
-   "type": "weekly",
+   "type": "weekend",
    "starts": "2026-11-24",
    "ends": "2026-12-01",
-   "description": "Special mutated variants of public events offer increased challenge and unique rewards."
+   "description": "Special mutated variants of public events with exclusive rewards available throughout the week."
   },
   {
    "id": "16e2b172b55e",
@@ -123,15 +123,15 @@
    "type": "weekend",
    "starts": "2026-11-26",
    "ends": "2026-11-30",
-   "description": "Earn experience points at double rate during this limited weekend event."
+   "description": "Earn double experience points across all activities during this extended weekend event."
   },
   {
-   "id": "991950db22f6",
-   "name": "World Pets Update (Patch 72) / Season 27",
+   "id": "99097e378421",
+   "name": "World Pets Update (Patch 72) / Season 27 Start",
    "type": "update",
    "starts": "2026-12-01",
    "ends": "",
-   "description": "Major update introducing world pets and starting Season 27 You're S.P.E.C.I.A.L."
+   "description": "Major update introducing world pets and beginning Season 27 titled You're S.P.E.C.I.A.L."
   },
   {
    "id": "d37fd4924971",
@@ -139,7 +139,7 @@
    "type": "weekend",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Treasure Hunter event returns with double mutation spawns for increased legendary drops."
+   "description": "Treasure Hunter event returns with double mutation chance on enemies."
   },
   {
    "id": "eab26cc5304a",
@@ -147,7 +147,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Limited-time seasonal event featuring holiday-themed scorched enemies with unique rewards."
+   "description": "Limited-time holiday-themed event featuring special Scorched enemies with festive rewards."
   }
  ],
  "season": {
