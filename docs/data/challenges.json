@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:53:34.993305+00:00",
+ "updated": "2026-11-29T02:54:18.567373+00:00",
  "daily": {
   "period_start": "2026-11-28T12:00:00-05:00",
   "resets_at": "2026-11-29T12:00:00-05:00",
@@ -13,38 +13,38 @@
    {
     "id": "492dca4f5495",
     "title": "Collect Soap",
-    "detail": "Find soap at The Whitespring Resort in the red brick building behind the main building, or collect from a Whitespring Robo Butler Collectron.",
+    "detail": "Find soap at The Whitespring Resort in the red brick building behind the main building, or collect from Whitespring Robo Butler Collectron.",
     "score": null
    },
    {
     "id": "9628573bfaec",
     "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Collect from a Nuka-Cola Collectron Station if available.",
+    "detail": "Collect from Nuka-Cola Collectron Station at your C.A.M.P. if available.",
     "score": null
    },
    {
     "id": "be646a7f7f8c",
     "title": "Complete a Mutated Public Event",
-    "detail": "Look for green hexagon icons with DNA strands on the map.",
+    "detail": "Look for green hexagon icon with DNA strand on map, starts on the hour.",
     "score": null
    },
    {
     "id": "81f5122b79a5",
     "title": "Craft Ammo at a Workbench",
-    "detail": "Use a Tinker's Workbench at your C.A.M.P. or public locations like The Whitespring Resort.",
-    "score": 50
+    "detail": "Use Tinker's Workbench at C.A.M.P. or public location like The Whitespring Resort.",
+    "score": null
    },
    {
     "id": "552236e07671",
     "title": "Kill a Mutated Enemy",
-    "detail": "Join a Mutated Public Event marked with a green hexagon and DNA strand on the map.",
+    "detail": "Join a Mutated Public Event marked with green hexagon DNA strand icon on map.",
     "score": 10
    },
    {
     "id": "4c15cdb8db14",
     "title": "Kill an Enemy during an Infestation while on a Team",
-    "detail": "Form or join a team, then find and clear enemies in an Infestation hotspot.",
-    "score": 3
+    "detail": "Form or join a team, then find and clear an Infestation hotspot.",
+    "score": null
    }
   ]
  },
@@ -61,50 +61,50 @@
    {
     "id": "3b0fac3d872d",
     "title": "Buy an item from or Sell an item to another Player",
-    "detail": "Visit another player's C.A.M.P. vendor and complete a transaction.",
+    "detail": "Visit another player's C.A.M.P. vendor and buy or sell an item.",
     "score": 15
    },
    {
     "id": "f581455e3f28",
     "title": "Collect Caps",
-    "detail": "Sell weapons, junk, chems, or food to vendors for the fastest method.",
+    "detail": "Collect from containers or sell items to vendors; train station vendors are fastest.",
     "score": 2500
    },
    {
     "id": "7574c0650f36",
     "title": "Complete an Event or Activity",
-    "detail": "Join any public event or activity available on the map.",
+    "detail": "Public events spawn server-wide every 20 minutes, marked with yellow Event icon on map.",
     "score": 3
    },
    {
     "id": "7ff6d395fa1c",
     "title": "Complete an Infestation",
-    "detail": "Find an Infestation hotspot on the map and defeat all enemies to completion.",
-    "score": null
+    "detail": "Find the gray cloudy Infestation area on map, locate the red hotspot, and defeat the boss.",
+    "score": 3
    },
    {
     "id": "85c05a6a3d14",
     "title": "Kill The Reborn Pint-Sized Slasher",
-    "detail": "Start a Head Hunt at Highway Town using a wanted poster, then defeat the Slasher.",
+    "detail": "Start a Head Hunt at Highway Town bounty board; Slasher appears as uninvited guest at event end.",
     "score": 1
-   },
-   {
-    "id": "ff1bd233d019",
-    "title": "Kill a Legendary Creature",
-    "detail": "Join events like Leader of the Pack, Radiation Rumble, or Uranium Fever to find legendary enemies.",
-    "score": 5
-   },
-   {
-    "id": "56e252140249",
-    "title": "Kill a Pint-Sized Phantom during an Infestation",
-    "detail": "Find Phantoms inside an Infestation hotspot and defeat them.",
-    "score": 20
    },
    {
     "id": "62aa30b3dbba",
     "title": "Kill a Mutated Enemy",
-    "detail": "Find mutated enemies in Mutated Public Events or Daily Ops.",
+    "detail": "Mutated enemies appear during Mutated Public Events or Daily Ops.",
     "score": 30
+   },
+   {
+    "id": "56e252140249",
+    "title": "Kill a Pint-Sized Phantom during an Infestation",
+    "detail": "Pint-Sized Phantoms are masked cultists that can take over Infestations; kill them in the hotspot.",
+    "score": 20
+   },
+   {
+    "id": "ff1bd233d019",
+    "title": "Kill a Legendary Creature",
+    "detail": "Join Leader of the Pack event at Tyler County Fairgrounds or other legend-spawning public events.",
+    "score": 5
    }
   ]
  },
@@ -115,7 +115,7 @@
    "type": "weekend",
    "starts": "2026-11-24",
    "ends": "2026-12-01",
-   "description": "Special mutated variants of public events with exclusive rewards available throughout the week."
+   "description": "Special mutated variants of public events offer enhanced rewards during this week-long event."
   },
   {
    "id": "16e2b172b55e",
@@ -123,15 +123,15 @@
    "type": "weekend",
    "starts": "2026-11-26",
    "ends": "2026-11-30",
-   "description": "Earn double experience points across all activities during this extended weekend event."
+   "description": "Experience points earned are doubled, with additional XP buffs and tips available."
   },
   {
-   "id": "99097e378421",
-   "name": "World Pets Update (Patch 72) / Season 27 Start",
+   "id": "0ab269bd874c",
+   "name": "World Pets Update (Patch 72)",
    "type": "update",
    "starts": "2026-12-01",
-   "ends": "",
-   "description": "Major update introducing world pets and beginning Season 27 titled You're S.P.E.C.I.A.L."
+   "ends": "2026-12-01",
+   "description": "Major update introducing world pets and beginning Season 27."
   },
   {
    "id": "d37fd4924971",
@@ -139,7 +139,7 @@
    "type": "weekend",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Treasure Hunter event returns with double mutation chance on enemies."
+   "description": "Treasure Hunter event returns with double mutation rewards and special farming opportunities."
   },
   {
    "id": "eab26cc5304a",
@@ -147,7 +147,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Limited-time holiday-themed event featuring special Scorched enemies with festive rewards."
+   "description": "Holiday-themed Scorched creatures appear across Appalachia with festive rewards."
   }
  ],
  "season": {
