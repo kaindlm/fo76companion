@@ -1,50 +1,50 @@
 {
- "updated": "2026-11-29T02:54:18.567373+00:00",
+ "updated": "2026-11-29T23:13:32.938856+00:00",
  "daily": {
-  "period_start": "2026-11-28T12:00:00-05:00",
-  "resets_at": "2026-11-29T12:00:00-05:00",
+  "period_start": "2026-11-29T12:00:00-05:00",
+  "resets_at": "2026-11-30T12:00:00-05:00",
   "items": [
    {
-    "id": "a49e72e0f53d",
-    "title": "Kill an Enemy in the Ash Heap Region",
-    "detail": "Fast travel to Camden Park where many Scorched spawn.",
-    "score": 5
+    "id": "813eb997c43e",
+    "title": "Cook Yao Guai Ribs",
+    "detail": "Cook at a Cooking Station using 2 Wood and 2 Yao Guai Meat",
+    "score": 250
    },
    {
-    "id": "492dca4f5495",
-    "title": "Collect Soap",
-    "detail": "Find soap at The Whitespring Resort in the red brick building behind the main building, or collect from Whitespring Robo Butler Collectron.",
-    "score": null
+    "id": "786d0df6743b",
+    "title": "Collect a Lighter, Cigarette or Cigar",
+    "detail": "Collect from Doctor's Orders Cigarette Machine or player C.A.M.P.s",
+    "score": 250
    },
    {
-    "id": "9628573bfaec",
-    "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Collect from Nuka-Cola Collectron Station at your C.A.M.P. if available.",
-    "score": null
+    "id": "127c2a0e16ac",
+    "title": "Complete an Event or Activity while in a Team",
+    "detail": "Join a Team first, then complete any public event or activity",
+    "score": 250
    },
    {
-    "id": "be646a7f7f8c",
-    "title": "Complete a Mutated Public Event",
-    "detail": "Look for green hexagon icon with DNA strand on map, starts on the hour.",
-    "score": null
+    "id": "14bb88081b64",
+    "title": "Cripple enemy limbs",
+    "detail": "Aim at limbs with a rifle and cripple them; use V.A.T.S. for easier targeting",
+    "score": 250
    },
    {
-    "id": "81f5122b79a5",
-    "title": "Craft Ammo at a Workbench",
-    "detail": "Use Tinker's Workbench at C.A.M.P. or public location like The Whitespring Resort.",
-    "score": null
+    "id": "688a6eec9430",
+    "title": "Kill a Pint-Sized Phantom during an Infestation",
+    "detail": "Find Infestations on the map and eliminate Phantoms inside the hotspot",
+    "score": 250
    },
    {
-    "id": "552236e07671",
-    "title": "Kill a Mutated Enemy",
-    "detail": "Join a Mutated Public Event marked with green hexagon DNA strand icon on map.",
-    "score": 10
+    "id": "4c28d746349d",
+    "title": "Plant a Crop in a Workshop or C.A.M.P.",
+    "detail": "Harvest a plant and plant the seed at your C.A.M.P. or workshop",
+    "score": 250
    },
    {
-    "id": "4c15cdb8db14",
-    "title": "Kill an Enemy during an Infestation while on a Team",
-    "detail": "Form or join a team, then find and clear an Infestation hotspot.",
-    "score": null
+    "id": "03ab5a0e5f59",
+    "title": "Use Photomode in your own C.A.M.P.",
+    "detail": "Open Photomode at your C.A.M.P. and take a photo",
+    "score": 250
    }
   ]
  },
@@ -55,56 +55,56 @@
    {
     "id": "1e0c7e29bfa9",
     "title": "Build a Decoration in a Shelter",
-    "detail": "Enter your C.A.M.P. shelter and place any decoration from the Decorations category.",
-    "score": 15
+    "detail": "Enter your Shelter and place any decoration from the Decorations category",
+    "score": 1500
    },
    {
     "id": "3b0fac3d872d",
     "title": "Buy an item from or Sell an item to another Player",
-    "detail": "Visit another player's C.A.M.P. vendor and buy or sell an item.",
-    "score": 15
+    "detail": "Visit another player's C.A.M.P. vendor and complete a transaction",
+    "score": 1500
    },
    {
     "id": "f581455e3f28",
     "title": "Collect Caps",
-    "detail": "Collect from containers or sell items to vendors; train station vendors are fastest.",
+    "detail": "Fastest way is to sell looted weapons, junk, chems, or food to vendors",
     "score": 2500
    },
    {
     "id": "7574c0650f36",
     "title": "Complete an Event or Activity",
-    "detail": "Public events spawn server-wide every 20 minutes, marked with yellow Event icon on map.",
-    "score": 3
+    "detail": "Public Events spawn every 20 minutes; Activities rotate more frequently",
+    "score": 1500
    },
    {
     "id": "7ff6d395fa1c",
     "title": "Complete an Infestation",
-    "detail": "Find the gray cloudy Infestation area on map, locate the red hotspot, and defeat the boss.",
-    "score": 3
+    "detail": "Find gray cloudy Infestation areas and complete the encounter to earn rare loot",
+    "score": 1500
    },
    {
     "id": "85c05a6a3d14",
     "title": "Kill The Reborn Pint-Sized Slasher",
-    "detail": "Start a Head Hunt at Highway Town bounty board; Slasher appears as uninvited guest at event end.",
-    "score": 1
+    "detail": "Start a Head Hunt at Highway Town; Slasher appears as an uninvited guest during the final stage",
+    "score": 1500
    },
    {
     "id": "62aa30b3dbba",
     "title": "Kill a Mutated Enemy",
-    "detail": "Mutated enemies appear during Mutated Public Events or Daily Ops.",
-    "score": 30
+    "detail": "Join a Mutated Public Event (marked with green hexagon DNA strand) on the hour",
+    "score": 1500
    },
    {
     "id": "56e252140249",
     "title": "Kill a Pint-Sized Phantom during an Infestation",
-    "detail": "Pint-Sized Phantoms are masked cultists that can take over Infestations; kill them in the hotspot.",
-    "score": 20
+    "detail": "Phantoms can take over Infestations; find and kill them inside the hotspot",
+    "score": 1500
    },
    {
     "id": "ff1bd233d019",
     "title": "Kill a Legendary Creature",
-    "detail": "Join Leader of the Pack event at Tyler County Fairgrounds or other legend-spawning public events.",
-    "score": 5
+    "detail": "Join public events like Radiation Rumble or Uranium Fever for Legendary enemies",
+    "score": 1500
    }
   ]
  },
@@ -112,10 +112,10 @@
   {
    "id": "a03a0ac660a1",
    "name": "Mutated Public Events",
-   "type": "weekend",
+   "type": "seasonal",
    "starts": "2026-11-24",
    "ends": "2026-12-01",
-   "description": "Special mutated variants of public events offer enhanced rewards during this week-long event."
+   "description": "Special mutated variants of public events offer exclusive rewards from Mutated Party Packages."
   },
   {
    "id": "16e2b172b55e",
@@ -123,23 +123,31 @@
    "type": "weekend",
    "starts": "2026-11-26",
    "ends": "2026-11-30",
-   "description": "Experience points earned are doubled, with additional XP buffs and tips available."
+   "description": "Experience points are doubled for all activities including kills, events, and quests."
   },
   {
-   "id": "0ab269bd874c",
-   "name": "World Pets Update (Patch 72)",
+   "id": "90bfb7d5d353",
+   "name": "World Pets Update",
    "type": "update",
    "starts": "2026-12-01",
    "ends": "2026-12-01",
-   "description": "Major update introducing world pets and beginning Season 27."
+   "description": "Patch 72 introduces World Pets feature and begins Season 27 'You're S.P.E.C.I.A.L.'."
   },
   {
    "id": "d37fd4924971",
    "name": "Treasure Hunter and Double Mutations",
-   "type": "weekend",
+   "type": "seasonal",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Treasure Hunter event returns with double mutation rewards and special farming opportunities."
+   "description": "Treasure Hunter event returns with double mutation chance during Daily Operations."
+  },
+  {
+   "id": "341d88aae308",
+   "name": "Murmrgh's Special Pick",
+   "type": "seasonal",
+   "starts": "2026-12-10",
+   "ends": "2026-12-14",
+   "description": "Murmrgh's featured legendary weapon crafting offers rotate during this period."
   },
   {
    "id": "eab26cc5304a",
@@ -147,7 +155,31 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Holiday-themed Scorched creatures appear across Appalachia with festive rewards."
+   "description": "Holiday-themed Scorched enemies spawn throughout Appalachia with exclusive gift rewards."
+  },
+  {
+   "id": "b5bbdebd6470",
+   "name": "Double SCORE, Caps-A-Plenty and Double Mutations",
+   "type": "seasonal",
+   "starts": "2026-12-17",
+   "ends": "2026-12-21",
+   "description": "Triple bonus weekend featuring double Scoreboard progress, bonus caps, and mutation chances."
+  },
+  {
+   "id": "c3e833930e8d",
+   "name": "Minerva's Big Sale",
+   "type": "seasonal",
+   "starts": "2026-12-17",
+   "ends": "2026-12-21",
+   "description": "Minerva offers expanded discount inventory with rare plans and equipment."
+  },
+  {
+   "id": "30cf0acd44fe",
+   "name": "Double XP Weekend",
+   "type": "weekend",
+   "starts": "2026-12-24",
+   "ends": "2026-12-28",
+   "description": "Holiday period double experience weekend to accelerate leveling and progression."
   }
  ],
  "season": {
