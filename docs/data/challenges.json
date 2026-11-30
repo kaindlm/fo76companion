@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:13:32.938856+00:00",
+ "updated": "2026-11-30T03:13:59.986380+00:00",
  "daily": {
   "period_start": "2026-11-29T12:00:00-05:00",
   "resets_at": "2026-11-30T12:00:00-05:00",
@@ -7,44 +7,44 @@
    {
     "id": "813eb997c43e",
     "title": "Cook Yao Guai Ribs",
-    "detail": "Cook at a Cooking Station using 2 Wood and 2 Yao Guai Meat",
-    "score": 250
+    "detail": "Cook at a station using 4 Wood and 4 Yao Guai Meat",
+    "score": null
    },
    {
     "id": "786d0df6743b",
     "title": "Collect a Lighter, Cigarette or Cigar",
     "detail": "Collect from Doctor's Orders Cigarette Machine or player C.A.M.P.s",
-    "score": 250
+    "score": null
    },
    {
     "id": "127c2a0e16ac",
     "title": "Complete an Event or Activity while in a Team",
-    "detail": "Join a Team first, then complete any public event or activity",
-    "score": 250
+    "detail": "Join a team and complete any public event",
+    "score": null
    },
    {
     "id": "14bb88081b64",
     "title": "Cripple enemy limbs",
-    "detail": "Aim at limbs with a rifle and cripple them; use V.A.T.S. for easier targeting",
-    "score": 250
+    "detail": "Cripple 6 limbs by targeting arms or legs with VATS",
+    "score": null
    },
    {
     "id": "688a6eec9430",
     "title": "Kill a Pint-Sized Phantom during an Infestation",
-    "detail": "Find Infestations on the map and eliminate Phantoms inside the hotspot",
-    "score": 250
+    "detail": "Find Pint-Sized Phantoms inside active Infestations",
+    "score": null
    },
    {
     "id": "4c28d746349d",
     "title": "Plant a Crop in a Workshop or C.A.M.P.",
-    "detail": "Harvest a plant and plant the seed at your C.A.M.P. or workshop",
-    "score": 250
+    "detail": "Plant harvested crops like Corn with Fertilizer",
+    "score": null
    },
    {
     "id": "03ab5a0e5f59",
     "title": "Use Photomode in your own C.A.M.P.",
     "detail": "Open Photomode at your C.A.M.P. and take a photo",
-    "score": 250
+    "score": null
    }
   ]
  },
@@ -55,55 +55,55 @@
    {
     "id": "1e0c7e29bfa9",
     "title": "Build a Decoration in a Shelter",
-    "detail": "Enter your Shelter and place any decoration from the Decorations category",
+    "detail": "Access Decorations category in shelter build menu and place any decoration",
     "score": 1500
    },
    {
     "id": "3b0fac3d872d",
     "title": "Buy an item from or Sell an item to another Player",
-    "detail": "Visit another player's C.A.M.P. vendor and complete a transaction",
+    "detail": "Visit another player's C.A.M.P. and trade",
     "score": 1500
    },
    {
     "id": "f581455e3f28",
     "title": "Collect Caps",
-    "detail": "Fastest way is to sell looted weapons, junk, chems, or food to vendors",
-    "score": 2500
+    "detail": "Collect 2500 Caps from loot, containers, or vendor sales",
+    "score": 1500
    },
    {
     "id": "7574c0650f36",
     "title": "Complete an Event or Activity",
-    "detail": "Public Events spawn every 20 minutes; Activities rotate more frequently",
+    "detail": "Complete 3 public events or activities",
     "score": 1500
    },
    {
     "id": "7ff6d395fa1c",
     "title": "Complete an Infestation",
-    "detail": "Find gray cloudy Infestation areas and complete the encounter to earn rare loot",
+    "detail": "Complete 3 Infestations for guaranteed 4-Star legendary rewards",
     "score": 1500
    },
    {
     "id": "85c05a6a3d14",
     "title": "Kill The Reborn Pint-Sized Slasher",
-    "detail": "Start a Head Hunt at Highway Town; Slasher appears as an uninvited guest during the final stage",
+    "detail": "Start a Head Hunt at Highway Town and defeat the Slasher during Infestation",
     "score": 1500
    },
    {
     "id": "62aa30b3dbba",
     "title": "Kill a Mutated Enemy",
-    "detail": "Join a Mutated Public Event (marked with green hexagon DNA strand) on the hour",
+    "detail": "Kill 30 Mutated Enemies from Mutated Public Events or Daily Ops",
     "score": 1500
    },
    {
     "id": "56e252140249",
     "title": "Kill a Pint-Sized Phantom during an Infestation",
-    "detail": "Phantoms can take over Infestations; find and kill them inside the hotspot",
+    "detail": "Kill 20 Pint-Sized Phantoms inside Infestations",
     "score": 1500
    },
    {
     "id": "ff1bd233d019",
     "title": "Kill a Legendary Creature",
-    "detail": "Join public events like Radiation Rumble or Uranium Fever for Legendary enemies",
+    "detail": "Kill 5 Legendary creatures like wolves or from public events",
     "score": 1500
    }
   ]
@@ -112,10 +112,10 @@
   {
    "id": "a03a0ac660a1",
    "name": "Mutated Public Events",
-   "type": "seasonal",
+   "type": "weekend",
    "starts": "2026-11-24",
    "ends": "2026-12-01",
-   "description": "Special mutated variants of public events offer exclusive rewards from Mutated Party Packages."
+   "description": "Special mutated variants appear during public events with rewards from Mutated Party Packages."
   },
   {
    "id": "16e2b172b55e",
@@ -123,31 +123,23 @@
    "type": "weekend",
    "starts": "2026-11-26",
    "ends": "2026-11-30",
-   "description": "Experience points are doubled for all activities including kills, events, and quests."
+   "description": "Experience gain is doubled across all activities for faster leveling."
   },
   {
    "id": "90bfb7d5d353",
    "name": "World Pets Update",
    "type": "update",
    "starts": "2026-12-01",
-   "ends": "2026-12-01",
-   "description": "Patch 72 introduces World Pets feature and begins Season 27 'You're S.P.E.C.I.A.L.'."
+   "ends": "",
+   "description": "Major update introducing world pets and starting Season 27."
   },
   {
    "id": "d37fd4924971",
    "name": "Treasure Hunter and Double Mutations",
-   "type": "seasonal",
+   "type": "weekend",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Treasure Hunter event returns with double mutation chance during Daily Operations."
-  },
-  {
-   "id": "341d88aae308",
-   "name": "Murmrgh's Special Pick",
-   "type": "seasonal",
-   "starts": "2026-12-10",
-   "ends": "2026-12-14",
-   "description": "Murmrgh's featured legendary weapon crafting offers rotate during this period."
+   "description": "Treasure Hunter event with double mutation chance during public events."
   },
   {
    "id": "eab26cc5304a",
@@ -155,31 +147,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Holiday-themed Scorched enemies spawn throughout Appalachia with exclusive gift rewards."
-  },
-  {
-   "id": "b5bbdebd6470",
-   "name": "Double SCORE, Caps-A-Plenty and Double Mutations",
-   "type": "seasonal",
-   "starts": "2026-12-17",
-   "ends": "2026-12-21",
-   "description": "Triple bonus weekend featuring double Scoreboard progress, bonus caps, and mutation chances."
-  },
-  {
-   "id": "c3e833930e8d",
-   "name": "Minerva's Big Sale",
-   "type": "seasonal",
-   "starts": "2026-12-17",
-   "ends": "2026-12-21",
-   "description": "Minerva offers expanded discount inventory with rare plans and equipment."
-  },
-  {
-   "id": "30cf0acd44fe",
-   "name": "Double XP Weekend",
-   "type": "weekend",
-   "starts": "2026-12-24",
-   "ends": "2026-12-28",
-   "description": "Holiday period double experience weekend to accelerate leveling and progression."
+   "description": "Holiday-themed Scorched enemies appear with special rewards and waterlogged gifts."
   }
  ],
  "season": {
