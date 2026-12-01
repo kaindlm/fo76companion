@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:48:51.503410+00:00",
+ "updated": "2026-12-01T10:29:20.346962+00:00",
  "daily": {
   "period_start": "2026-11-30T12:00:00-05:00",
   "resets_at": "2026-12-01T12:00:00-05:00",
@@ -13,13 +13,13 @@
    {
     "id": "100414eaadc1",
     "title": "Collect Mirelurk Eggs",
-    "detail": "Find them at nests around Ohio River Adventures.",
+    "detail": "Find them at nests along the Ohio River near Ohio River Adventures.",
     "score": 250
    },
    {
     "id": "302869cab707",
     "title": "Complete a Mutated Public Event",
-    "detail": "Look for the green hexagon DNA icon on the map.",
+    "detail": "Look for the green hexagon DNA icon on the map and join.",
     "score": 250
    },
    {
@@ -31,19 +31,19 @@
    {
     "id": "99ceae5b7df0",
     "title": "Kill a Mutated Enemy",
-    "detail": "Find them in Mutated Public Events or Daily Ops.",
+    "detail": "Mutated Enemies appear in Mutated Public Events or Daily Ops.",
     "score": 250
    },
    {
     "id": "408c609b5964",
     "title": "Kill an Enemy in the Toxic Valley Region",
-    "detail": "Grafton Steel has many Super Mutants.",
+    "detail": "Grafton Steel has many Super Mutants for quick kills.",
     "score": 250
    },
    {
     "id": "5fe3c2d6ce9e",
     "title": "Sell a Shotgun to an NPC vendor",
-    "detail": "Any shotgun type works at any NPC vendor.",
+    "detail": "Any shotgun type works; Whitespring Resort or train stations have vendors.",
     "score": 250
    }
   ]
@@ -55,55 +55,55 @@
    {
     "id": "1e0c7e29bfa9",
     "title": "Build a Decoration in a Shelter",
-    "detail": "Enter your Shelter and place any decoration from the build menu.",
+    "detail": "Enter your shelter and place any decoration from the Decorations category.",
     "score": 1500
    },
    {
     "id": "3b0fac3d872d",
     "title": "Buy an item from or Sell an item to another Player",
-    "detail": "Visit another player's C.A.M.P. with a vendor.",
+    "detail": "Visit another player's C.A.M.P. and trade with their vendor.",
     "score": 1500
    },
    {
     "id": "f581455e3f28",
     "title": "Collect Caps",
-    "detail": "Fastest way is selling looted items to vendors.",
-    "score": 2500
+    "detail": "Sell looted items to vendors for the fastest cap collection.",
+    "score": 1500
    },
    {
     "id": "7574c0650f36",
     "title": "Complete an Event or Activity",
-    "detail": "Public Events spawn server-wide every 20 minutes.",
+    "detail": "Public Events spawn server-wide every 20 minutes with yellow icons on the map.",
     "score": 1500
    },
    {
     "id": "7ff6d395fa1c",
     "title": "Complete an Infestation",
-    "detail": "Find the gray cloudy area on your map and complete the encounter.",
+    "detail": "Find the gray cloudy area on the map and defeat all enemies in the encounter.",
     "score": 1500
    },
    {
     "id": "85c05a6a3d14",
     "title": "Kill The Reborn Pint-Sized Slasher",
-    "detail": "It appears as a rare guest during Head Hunt events at Highway Town.",
+    "detail": "Start a Head Hunt at Highway Town; the Slasher appears as a rare encounter.",
     "score": 1500
    },
    {
     "id": "62aa30b3dbba",
     "title": "Kill a Mutated Enemy",
-    "detail": "Mutated Public Events are marked with green hexagon DNA icons.",
+    "detail": "Join a Mutated Public Event or run Daily Ops for guaranteed encounters.",
     "score": 1500
    },
    {
     "id": "56e252140249",
     "title": "Kill a Pint-Sized Phantom during an Infestation",
-    "detail": "These masked cultists can appear during Infestation encounters.",
+    "detail": "Phantoms can appear during Infestations; eliminate them in the hotspot.",
     "score": 1500
    },
    {
     "id": "ff1bd233d019",
     "title": "Kill a Legendary Creature",
-    "detail": "Tyler County Fairgrounds spawns Legendary wolves or join public events like Radiation Rumble.",
+    "detail": "Join events like Radiation Rumble or trigger Leader of the Pack at Tyler County Fairgrounds.",
     "score": 1500
    }
   ]
@@ -115,15 +115,15 @@
    "type": "seasonal",
    "starts": "2026-11-24",
    "ends": "2026-12-01",
-   "description": "Special mutated variants appear in public events with enhanced rewards from party packages."
+   "description": "Special public events with mutated enemies and exclusive rewards active throughout the week."
   },
   {
-   "id": "0ab269bd874c",
-   "name": "World Pets Update (Patch 72)",
+   "id": "0772e4f028ba",
+   "name": "World Pets Update (Patch 72) Start: Season 27",
    "type": "update",
    "starts": "2026-12-01",
-   "ends": "",
-   "description": "Major update introducing world pets and starting Season 27."
+   "ends": "2026-12-01",
+   "description": "Major update introducing world pets and beginning Season 27 You Are S.P.E.C.I.A.L."
   },
   {
    "id": "d37fd4924971",
@@ -131,7 +131,7 @@
    "type": "weekend",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Treasure Hunter event returns with double mutation rewards."
+   "description": "Treasure Hunter event with double mutation rewards available for a limited time."
   },
   {
    "id": "eab26cc5304a",
@@ -139,7 +139,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Holiday-themed Scorched creatures appear across Appalachia with special rewards."
+   "description": "Holiday-themed scorched enemies spawn with special gifts and festive rewards."
   },
   {
    "id": "30cf0acd44fe",
@@ -147,7 +147,7 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Experience gains are doubled across all activities."
+   "description": "Doubled experience gain for all activities across the game."
   }
  ],
  "season": {
