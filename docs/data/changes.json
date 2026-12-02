@@ -48,6 +48,13 @@
    "date": "",
    "url": "https://fallout.fandom.com/wiki/Fallout_76_patch_1.7.23.30",
    "source": "Fallout wiki"
+  },
+  {
+   "id": "wiki:Fallout 76 patch 1.7.28.12",
+   "title": "Patch 1.7.28.12: World Pets Release",
+   "date": "",
+   "url": "https://fallout.fandom.com/wiki/Fallout_76_patch_1.7.28.12",
+   "source": "Fallout wiki"
   }
  ],
  "changes": [
@@ -3758,7 +3765,583 @@
    "id": "c9ef0074edc781",
    "patch_id": "wiki:Fallout 76 patch 1.7.27.11",
    "found": 1792518830
+  },
+  {
+   "name": "Enclave Scientist Outfit",
+   "kind": "consumable",
+   "direction": "change",
+   "summary": "Can now be worn with armor.",
+   "id": "57d956c96b33df",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Barbershop Outfit",
+   "kind": "consumable",
+   "direction": "change",
+   "summary": "Weight standardized to 0.1, consistent with other outfits.",
+   "id": "cfe165b08d7c4c",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Sympto-matic",
+   "kind": "item",
+   "direction": "fix",
+   "summary": "Fixed an idle animation.",
+   "id": "8d5960998f0c62",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Slice of Vault-Tec Gelatin Cake",
+   "kind": "item",
+   "direction": "fix",
+   "summary": "Missing gelatin issue fixed.",
+   "id": "33cb571b4252d0",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Vault Girl Broach Flair",
+   "kind": "item",
+   "direction": "fix",
+   "summary": "Now craftable.",
+   "id": "8a212ef8397738",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Ghost Backpack Flair",
+   "kind": "item",
+   "direction": "fix",
+   "summary": "Now can be placed on displays.",
+   "id": "c3501942e07440",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Large Metal Fountain",
+   "kind": "item",
+   "direction": "change",
+   "summary": "Renamed from 'Stone Fountain' and fixed plan teaching issue.",
+   "id": "e5d0c4cb5dd5c2",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Creepy Cultist Well",
+   "kind": "item",
+   "direction": "fix",
+   "summary": "Fixed incorrect categorization.",
+   "id": "b0b70cc35794c5",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Cactus Prop",
+   "kind": "item",
+   "direction": "fix",
+   "summary": "Now buildable in Workshops.",
+   "id": "3b582811765e88",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Royal Jelly",
+   "kind": "consumable",
+   "direction": "fix",
+   "summary": "Honey Beasts now drop the correct version and incorrect version no longer drops from any source.",
+   "id": "a0b8f35814ea0d",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Cryo damage",
+   "kind": "other",
+   "direction": "nerf",
+   "summary": "No longer immediately freezes targets.",
+   "id": "d481f377cd4ccf",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Bobblehead Box",
+   "kind": "consumable",
+   "direction": "buff",
+   "summary": "Daily purchase limit increased from 6 to 15.",
+   "id": "85a545e27292a5",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Mod boxes",
+   "kind": "consumable",
+   "direction": "buff",
+   "summary": "Weight reduced from 1 to 0.25 for normal mod boxes and from 1 to 0.5 for special mod boxes.",
+   "id": "6264e240d846f4",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Ultracite Shotgun",
+   "kind": "weapon",
+   "direction": "fix",
+   "summary": "Now correctly unlocked when any related Prime Receiver is learned.",
+   "id": "1af8728eb04ca9",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Railway Spikes",
+   "kind": "consumable",
+   "direction": "fix",
+   "summary": "Now correctly unlocked when any related Prime Receiver is learned.",
+   "id": "97543c3bbc35be",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Prime Receiver plans for Combat Shotgun and Railway Rifle",
+   "kind": "plan",
+   "direction": "nerf",
+   "summary": "No longer continue to drop after being learned.",
+   "id": "4d7136edd22427",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Swamp Plants",
+   "kind": "consumable",
+   "direction": "buff",
+   "summary": "Harvest rate from Strangler Blooms increased and can now be harvested from Strangler Pods.",
+   "id": "fa398d54cd3013",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Prickeye Plants",
+   "kind": "consumable",
+   "direction": "fix",
+   "summary": "Now properly affected by nuke zones.",
+   "id": "530e660c407177",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Head Hunts",
+   "kind": "quest",
+   "direction": "fix",
+   "summary": "Fixed issue preventing progression to 'Kill Boss' objective.",
+   "id": "3359819c8c5470",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Repeatable quests",
+   "kind": "quest",
+   "direction": "fix",
+   "summary": "Fixed issue where players were sometimes unable to start them.",
+   "id": "72de506b35067d",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Breach and Clear containers",
+   "kind": "item",
+   "direction": "change",
+   "summary": "Items now scale based on character level.",
+   "id": "f181283f78ab6e",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Infestations Cultists",
+   "kind": "other",
+   "direction": "fix",
+   "summary": "Now count toward completing the Daily 'Kill Cultists' challenge.",
+   "id": "f1f2d68bca82f3",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Mirelurk Softshell Cake",
+   "kind": "consumable",
+   "direction": "fix",
+   "summary": "Now counts towards the 'Eat a Cake, Pie, or Candy' Daily Challenge.",
+   "id": "30c905a08c9b9f",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "MUtton Meat Pie",
+   "kind": "consumable",
+   "direction": "fix",
+   "summary": "Now counts towards the 'Eat a Cake, Pie, or Candy' Daily Challenge.",
+   "id": "a21bdcc255dfaf",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Dirty Laundry",
+   "kind": "quest",
+   "direction": "fix",
+   "summary": "Fixed issue that could prevent progress.",
+   "id": "7e990b11ed9a11",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Toxic",
+   "kind": "legendary_effect",
+   "direction": "buff",
+   "summary": "Can now be applied to weapons, adds toxic damage type, and proc chance increased from 5% to 30%.",
+   "id": "4001ac8b6e6eb6",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Burning",
+   "kind": "legendary_effect",
+   "direction": "buff",
+   "summary": "Can now be applied to weapons, adds burning damage type, and proc chance increased from 5% to 30%.",
+   "id": "2ee731edc88055",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Frozen",
+   "kind": "legendary_effect",
+   "direction": "buff",
+   "summary": "Can now be applied to weapons, adds frozen damage type, and proc chance increased from 5% to 30%.",
+   "id": "1d34e0948b9552",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Electrified",
+   "kind": "legendary_effect",
+   "direction": "buff",
+   "summary": "Proc chance increased from 5% to 30%.",
+   "id": "e93820d61a4c55",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Cryologist's",
+   "kind": "legendary_effect",
+   "direction": "added",
+   "summary": "New 2-Star weapon legendary mod that increases cryo damage by 30%.",
+   "id": "3484ba3f3ae375",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Pyro-Technician's",
+   "kind": "legendary_effect",
+   "direction": "added",
+   "summary": "New 2-Star weapon legendary mod that increases fire damage by 30%.",
+   "id": "e61a27a65d56ab",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Poisoner's",
+   "kind": "legendary_effect",
+   "direction": "added",
+   "summary": "New 2-Star weapon legendary mod that increases poison damage by 30%.",
+   "id": "1316ac6f42b4a1",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "HazMat",
+   "kind": "legendary_effect",
+   "direction": "added",
+   "summary": "New 2-Star weapon legendary mod that increases damage by 30%.",
+   "id": "9fafc9fc87435f",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Rapid",
+   "kind": "legendary_effect",
+   "direction": "buff",
+   "summary": "2-Star mod now also reduces Charge Time on Charging Weapons.",
+   "id": "693a5906dd59a5",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Bloodied",
+   "kind": "legendary_effect",
+   "direction": "nerf",
+   "summary": "1-Star mod no longer scales below 20% HP, with full damage bonus now at 20% HP.",
+   "id": "821974f7746cdc",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Icemen's",
+   "kind": "legendary_effect",
+   "direction": "buff",
+   "summary": "Now increases damage against frozen targets by 50% and can be attached to any weapon.",
+   "id": "e35c055788047b",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Stabilizer's",
+   "kind": "legendary_effect",
+   "direction": "fix",
+   "summary": "Now gives correct 40% reduction instead of 80%.",
+   "id": "edaf5b2bc45154",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Solar Powered",
+   "kind": "perk",
+   "direction": "fix",
+   "summary": "Now interacts correctly with Night Light.",
+   "id": "e6c5cf0f563460",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Nerd Rage!",
+   "kind": "perk",
+   "direction": "buff",
+   "summary": "No longer scales below 20% HP, AP regen increased from 15% to 25% at 20% HP, and damage bonus increased from 40% to 60%.",
+   "id": "6872af52f9abba",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Center Masochist",
+   "kind": "perk",
+   "direction": "change",
+   "summary": "Added flavor text.",
+   "id": "949ed61efc44b8",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Fast Fighter",
+   "kind": "perk",
+   "direction": "change",
+   "summary": "Added flavor text.",
+   "id": "ee4e675edcfd85",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Number Cruncher",
+   "kind": "perk",
+   "direction": "change",
+   "summary": "Added flavor text.",
+   "id": "50699e6da6a869",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Adrenal Reaction",
+   "kind": "mutation",
+   "direction": "fix",
+   "summary": "Fixed issue that could cause it to provide bonuses without a killstreak.",
+   "id": "6b1128c85318a1",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Hellcat Power Armor",
+   "kind": "power_armor",
+   "direction": "buff",
+   "summary": "New Set Bonus: gain 10% Damage Reduction and an additional 5% per Teammate in Power Armor.",
+   "id": "033befb6eb040d",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Roadside Warrior Headlamp",
+   "kind": "item",
+   "direction": "fix",
+   "summary": "Fixed issue when applied to Vulcan Power Armor.",
+   "id": "e2d830fa559e8e",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Blasted Barrel Planter",
+   "kind": "weapon",
+   "direction": "nerf",
+   "summary": "Glow effect reduced based on feedback.",
+   "id": "9f122ad4e7711e",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Pint-sized slasher knife handle skin",
+   "kind": "consumable",
+   "direction": "fix",
+   "summary": "Now appears correctly.",
+   "id": "3ec9d13ddb3186",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Vault 63 laser minigun",
+   "kind": "weapon",
+   "direction": "fix",
+   "summary": "Fixed Overheat issue.",
+   "id": "b923cefaecd079",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Vault 63 gauss minigun",
+   "kind": "weapon",
+   "direction": "fix",
+   "summary": "Fixed Overheat issue.",
+   "id": "791827b82dd4f3",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Medical Malpractice",
+   "kind": "weapon",
+   "direction": "fix",
+   "summary": "No longer has two 'Gilded Paint' options available.",
+   "id": "bb149297b5d170",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Cold Shoulder Paint",
+   "kind": "consumable",
+   "direction": "change",
+   "summary": "Now requires either Stamp Vendor Recipe to have been learned or to have unlocked the Cold Shoulder in Season 12.",
+   "id": "e63aaac3aba8a9",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Prime Railway Automatic Receiver",
+   "kind": "plan",
+   "direction": "buff",
+   "summary": "Learning it now also teaches related ammo types for crafting and plan no longer drops after learning.",
+   "id": "3b55437c338776",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Prime Railway Shotgun Receiver",
+   "kind": "plan",
+   "direction": "buff",
+   "summary": "Learning it now also teaches related ammo types for crafting and plan no longer drops after learning.",
+   "id": "c293bd7750e260",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Prime Combat Shotgun Automatic Receiver",
+   "kind": "plan",
+   "direction": "buff",
+   "summary": "Learning it now also teaches related ammo types for crafting and plan no longer drops after learning.",
+   "id": "76844a87904aa6",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "The Gutter",
+   "kind": "weapon",
+   "direction": "fix",
+   "summary": "Now craftable at the workbench and learning the plan teaches both the weapon and the paint.",
+   "id": "0fa9689283a0f0",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Ogua Claw",
+   "kind": "weapon",
+   "direction": "buff",
+   "summary": "Now blocks 30% of damage instead of 15%.",
+   "id": "bbb8e37ee6963a",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "50 Cal Machine Gun",
+   "kind": "weapon",
+   "direction": "change",
+   "summary": "Reworked barrel mods, added receiver, magazine, and grip mod slots.",
+   "id": "810fe09e4b258c",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Single Action Revolver",
+   "kind": "weapon",
+   "direction": "buff",
+   "summary": "Added assortment of Barrel, Grip, and Receiver mods.",
+   "id": "4af220405c17ad",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Gauss Shotgun",
+   "kind": "weapon",
+   "direction": "buff",
+   "summary": "Expanded selection of mods to be on par with other shotguns.",
+   "id": "3c1d646fda4a18",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Gauss Pistol",
+   "kind": "weapon",
+   "direction": "buff",
+   "summary": "Expanded selection of mods, added Energy Barrel, and increased ammo capacity from Drum Magazine.",
+   "id": "ff6f8656201291",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "M79 Grenade Launcher",
+   "kind": "weapon",
+   "direction": "buff",
+   "summary": "Expanded selection of mods.",
+   "id": "a50e74d4337df0",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Crusader Pistol",
+   "kind": "weapon",
+   "direction": "buff",
+   "summary": "Expanded selection of mods and moved ammo converting mods to their own slot.",
+   "id": "c9340a435e830c",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Melee Weapons",
+   "kind": "weapon",
+   "direction": "buff",
+   "summary": "Added standard selection of grip mods to all melee weapons.",
+   "id": "5428e8e124ce5c",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
+  },
+  {
+   "name": "Laser Gun Medium Scope plans",
+   "kind": "plan",
+   "direction": "added",
+   "summary": "Added to rare rewards from Mutated Events.",
+   "id": "ece54dab985fe6",
+   "patch_id": "wiki:Fallout 76 patch 1.7.28.12",
+   "found": 1796221892
   }
  ],
- "updated": "2026-12-01T10:29:21.288286+00:00"
+ "updated": "2026-12-02T14:32:06.692402+00:00"
 }

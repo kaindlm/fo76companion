@@ -1,137 +1,129 @@
 {
- "updated": "2026-12-01T10:29:20.346962+00:00",
+ "updated": "2026-12-02T14:31:32.013070+00:00",
  "daily": {
-  "period_start": "2026-11-30T12:00:00-05:00",
-  "resets_at": "2026-12-01T12:00:00-05:00",
+  "period_start": "2026-12-01T12:00:00-05:00",
+  "resets_at": "2026-12-02T12:00:00-05:00",
   "items": [
    {
-    "id": "948283654272",
-    "title": "Scrap junk to produce Aluminum",
-    "detail": "Craft Bulk Aluminum at a Tinker's Workbench, then scrap it.",
+    "id": "0ad2f2d64c62",
+    "title": "Drink Purified Water",
+    "detail": "Collect from C.A.M.P. water purifier or find in chem boxes",
     "score": 250
    },
    {
-    "id": "100414eaadc1",
-    "title": "Collect Mirelurk Eggs",
-    "detail": "Find them at nests along the Ohio River near Ohio River Adventures.",
+    "id": "82906ecbc679",
+    "title": "Complete an Event or Activity",
+    "detail": "Public events spawn every 20 minutes and show on map with yellow icon",
     "score": 250
    },
    {
-    "id": "302869cab707",
-    "title": "Complete a Mutated Public Event",
-    "detail": "Look for the green hexagon DNA icon on the map and join.",
+    "id": "f61f4b27732d",
+    "title": "Craft or Scrap Armor",
+    "detail": "Craft basic armor at any armor workbench or scrap found pieces",
     "score": 250
    },
    {
-    "id": "91495d0e325a",
-    "title": "Craft any Plushie at a Tinkerer's Bench",
-    "detail": "Use a Tinkerer's Workbench at your C.A.M.P. or Whitespring Resort.",
+    "id": "b5b8edf7149a",
+    "title": "Cripple a Human's Head",
+    "detail": "Point Pleasant and Lucky Hole Mine have dense groups of cultists",
     "score": 250
    },
    {
-    "id": "99ceae5b7df0",
-    "title": "Kill a Mutated Enemy",
-    "detail": "Mutated Enemies appear in Mutated Public Events or Daily Ops.",
+    "id": "c47996196fb1",
+    "title": "Kill a Deathclaw",
+    "detail": "Abandoned Waste Dump has 2 Deathclaws; aim for belly weak spot",
     "score": 250
    },
    {
-    "id": "408c609b5964",
-    "title": "Kill an Enemy in the Toxic Valley Region",
-    "detail": "Grafton Steel has many Super Mutants for quick kills.",
+    "id": "5aba7e2fa121",
+    "title": "Kill a Scorched",
+    "detail": "Wavy Willard's Water Park has reliable Scorched spawns",
     "score": 250
    },
    {
-    "id": "5fe3c2d6ce9e",
-    "title": "Sell a Shotgun to an NPC vendor",
-    "detail": "Any shotgun type works; Whitespring Resort or train stations have vendors.",
+    "id": "936ba10cc11b",
+    "title": "Scrap junk to produce Glass",
+    "detail": "Craft Bulk Glass at tinker's workbench then scrap it",
     "score": 250
    }
   ]
  },
  "weekly": {
-  "period_start": "2026-11-24T12:00:00-05:00",
-  "resets_at": "2026-12-01T12:00:00-05:00",
+  "period_start": "2026-12-01T12:00:00-05:00",
+  "resets_at": "2026-12-08T12:00:00-05:00",
   "items": [
    {
-    "id": "1e0c7e29bfa9",
-    "title": "Build a Decoration in a Shelter",
-    "detail": "Enter your shelter and place any decoration from the Decorations category.",
+    "id": "3f0bb2e7e821",
+    "title": "Build Anything in a Workshop or C.A.M.P.",
+    "detail": "Place any decoration or structural piece from build menu",
     "score": 1500
    },
    {
-    "id": "3b0fac3d872d",
-    "title": "Buy an item from or Sell an item to another Player",
-    "detail": "Visit another player's C.A.M.P. and trade with their vendor.",
+    "id": "7a5365763b73",
+    "title": "Collect Pre-war Food",
+    "detail": "Find in chem boxes or collect from C.A.M.P. machines like Weenie Wagon",
     "score": 1500
    },
    {
-    "id": "f581455e3f28",
-    "title": "Collect Caps",
-    "detail": "Sell looted items to vendors for the fastest cap collection.",
+    "id": "ce9123562b80",
+    "title": "Collect any flavor of Nuka-Cola",
+    "detail": "Use Nuka-Cola Collectron Station or set any Collectron to collect it",
     "score": 1500
    },
    {
-    "id": "7574c0650f36",
+    "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Public Events spawn server-wide every 20 minutes with yellow icons on the map.",
+    "detail": "Public events spawn server-wide every 20 minutes",
     "score": 1500
    },
    {
-    "id": "7ff6d395fa1c",
-    "title": "Complete an Infestation",
-    "detail": "Find the gray cloudy area on the map and defeat all enemies in the encounter.",
+    "id": "c5bbfaff522c",
+    "title": "Craft Bulk Wood",
+    "detail": "Craft at tinker's workbench using wood scraps and plastic",
     "score": 1500
    },
    {
-    "id": "85c05a6a3d14",
-    "title": "Kill The Reborn Pint-Sized Slasher",
-    "detail": "Start a Head Hunt at Highway Town; the Slasher appears as a rare encounter.",
+    "id": "4d3d184b4888",
+    "title": "Drink Nuka-Cola",
+    "detail": "Collect from Nuka-Cola Collectron Station and consume",
     "score": 1500
    },
    {
-    "id": "62aa30b3dbba",
-    "title": "Kill a Mutated Enemy",
-    "detail": "Join a Mutated Public Event or run Daily Ops for guaranteed encounters.",
+    "id": "bf93f910dca1",
+    "title": "Kill Insects",
+    "detail": "Giant Teapot and Tanagra Town have reliable insect spawns",
     "score": 1500
    },
    {
-    "id": "56e252140249",
-    "title": "Kill a Pint-Sized Phantom during an Infestation",
-    "detail": "Phantoms can appear during Infestations; eliminate them in the hotspot.",
+    "id": "9c576faa2904",
+    "title": "Kill a Scorched",
+    "detail": "Wavy Willard's Water Park yields up to a dozen Scorched per loop",
     "score": 1500
    },
    {
-    "id": "ff1bd233d019",
-    "title": "Kill a Legendary Creature",
-    "detail": "Join events like Radiation Rumble or trigger Leader of the Pack at Tyler County Fairgrounds.",
+    "id": "992e7c4ba2dc",
+    "title": "Scrap junk to produce Acid",
+    "detail": "Craft Bulk Acid at tinker's workbench then scrap it",
     "score": 1500
    }
   ]
  },
  "events": [
   {
-   "id": "a03a0ac660a1",
-   "name": "Mutated Public Events",
-   "type": "seasonal",
-   "starts": "2026-11-24",
-   "ends": "2026-12-01",
-   "description": "Special public events with mutated enemies and exclusive rewards active throughout the week."
-  },
-  {
-   "id": "0772e4f028ba",
-   "name": "World Pets Update (Patch 72) Start: Season 27",
-   "type": "update",
-   "starts": "2026-12-01",
-   "ends": "2026-12-01",
-   "description": "Major update introducing world pets and beginning Season 27 You Are S.P.E.C.I.A.L."
-  },
-  {
    "id": "d37fd4924971",
    "name": "Treasure Hunter and Double Mutations",
    "type": "weekend",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Treasure Hunter event with double mutation rewards available for a limited time."
+   "description": "Limited-time event featuring Treasure Hunter enemies with rare loot drops and doubled mutation chances."
+  },
+  {
+   "id": "341d88aae308",
+   "name": "Murmrgh's Special Pick",
+   "type": "weekend",
+   "starts": "2026-12-10",
+   "ends": "2026-12-14",
+   "description": "Minerva-style vendor event showcasing legendary weapon and armor modules from Murmrgh's inventory."
   },
   {
    "id": "eab26cc5304a",
@@ -139,7 +131,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Holiday-themed scorched enemies spawn with special gifts and festive rewards."
+   "description": "Festive-themed Scorched creatures spawn throughout Appalachia with holiday-themed rewards and waterlogged gifts."
   },
   {
    "id": "30cf0acd44fe",
@@ -147,7 +139,7 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Doubled experience gain for all activities across the game."
+   "description": "Earn double experience points from all activities including combat, quests, and events."
   }
  ],
  "season": {
