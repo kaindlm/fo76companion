@@ -1,49 +1,49 @@
 {
- "updated": "2026-12-02T14:31:32.013070+00:00",
+ "updated": "2026-12-02T17:18:38.635077+00:00",
  "daily": {
-  "period_start": "2026-12-01T12:00:00-05:00",
-  "resets_at": "2026-12-02T12:00:00-05:00",
+  "period_start": "2026-12-02T12:00:00-05:00",
+  "resets_at": "2026-12-03T12:00:00-05:00",
   "items": [
    {
-    "id": "0ad2f2d64c62",
+    "id": "b25355a7722f",
     "title": "Drink Purified Water",
-    "detail": "Collect from C.A.M.P. water purifier or find in chem boxes",
+    "detail": "Collect from C.A.M.P. water purifier or check chem boxes",
     "score": 250
    },
    {
-    "id": "82906ecbc679",
+    "id": "885a2f8329b2",
     "title": "Complete an Event or Activity",
-    "detail": "Public events spawn every 20 minutes and show on map with yellow icon",
+    "detail": "Fast travel to yellow Event icon on map or join an Activity",
     "score": 250
    },
    {
-    "id": "f61f4b27732d",
+    "id": "b6d91592a22c",
     "title": "Craft or Scrap Armor",
-    "detail": "Craft basic armor at any armor workbench or scrap found pieces",
+    "detail": "Craft basic armor at any armor workbench or scrap looted armor",
     "score": 250
    },
    {
-    "id": "b5b8edf7149a",
+    "id": "983d6518dc77",
     "title": "Cripple a Human's Head",
-    "detail": "Point Pleasant and Lucky Hole Mine have dense groups of cultists",
+    "detail": "Fast travel to Point Pleasant or Lucky Hole Mine for Cultists",
     "score": 250
    },
    {
-    "id": "c47996196fb1",
+    "id": "e3e4aa0617cd",
     "title": "Kill a Deathclaw",
-    "detail": "Abandoned Waste Dump has 2 Deathclaws; aim for belly weak spot",
+    "detail": "Two Deathclaws spawn at Abandoned Waste Dump; aim for belly",
     "score": 250
    },
    {
-    "id": "5aba7e2fa121",
+    "id": "2a978bad8f1b",
     "title": "Kill a Scorched",
-    "detail": "Wavy Willard's Water Park has reliable Scorched spawns",
+    "detail": "Fast travel to Wavy Willard's Water Park for reliable spawns",
     "score": 250
    },
    {
-    "id": "936ba10cc11b",
+    "id": "e5e64fb260ad",
     "title": "Scrap junk to produce Glass",
-    "detail": "Craft Bulk Glass at tinker's workbench then scrap it",
+    "detail": "Craft Bulk Glass at Tinker's Workbench then scrap it",
     "score": 250
    }
   ]
@@ -53,57 +53,63 @@
   "resets_at": "2026-12-08T12:00:00-05:00",
   "items": [
    {
+    "id": "c64c1c727ca0",
+    "title": "Complete a Gold Star Daily Challenge!",
+    "detail": "Earn gold star on three separate days by completing six dailies each day",
+    "score": 1500
+   },
+   {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Place any decoration or structural piece from build menu",
+    "detail": "Place any decoration or C.A.M.P. piece from build menu",
     "score": 1500
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Find in chem boxes or collect from C.A.M.P. machines like Weenie Wagon",
+    "detail": "Collect from C.A.M.P. machines or loot basement at Sunday Brothers' Cabin",
     "score": 1500
    },
    {
     "id": "ce9123562b80",
     "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Use Nuka-Cola Collectron Station or set any Collectron to collect it",
+    "detail": "Collect from Nuka-Cola Collectron Station at C.A.M.P.",
     "score": 1500
    },
    {
     "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Public events spawn server-wide every 20 minutes",
+    "detail": "Public Events spawn server-wide every 20 minutes",
     "score": 1500
    },
    {
     "id": "c5bbfaff522c",
     "title": "Craft Bulk Wood",
-    "detail": "Craft at tinker's workbench using wood scraps and plastic",
+    "detail": "Craft at Tinker's Workbench using Wood scraps and Plastic",
     "score": 1500
    },
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Collect from Nuka-Cola Collectron Station and consume",
+    "detail": "Collect Nuka-Cola from Collectron Station then drink it",
     "score": 1500
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Giant Teapot and Tanagra Town have reliable insect spawns",
+    "detail": "Kill bees at Giant Teapot or Cave Crickets at Tanagra Town",
     "score": 1500
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Wavy Willard's Water Park yields up to a dozen Scorched per loop",
+    "detail": "Fast travel to Wavy Willard's Water Park for reliable spawns",
     "score": 1500
    },
    {
     "id": "992e7c4ba2dc",
     "title": "Scrap junk to produce Acid",
-    "detail": "Craft Bulk Acid at tinker's workbench then scrap it",
+    "detail": "Craft Bulk Acid at Tinker's Workbench then scrap it",
     "score": 1500
    }
   ]
@@ -115,15 +121,7 @@
    "type": "weekend",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Limited-time event featuring Treasure Hunter enemies with rare loot drops and doubled mutation chances."
-  },
-  {
-   "id": "341d88aae308",
-   "name": "Murmrgh's Special Pick",
-   "type": "weekend",
-   "starts": "2026-12-10",
-   "ends": "2026-12-14",
-   "description": "Minerva-style vendor event showcasing legendary weapon and armor modules from Murmrgh's inventory."
+   "description": "Limited-time event with Treasure Hunter rewards and double mutation spawns."
   },
   {
    "id": "eab26cc5304a",
@@ -131,7 +129,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Festive-themed Scorched creatures spawn throughout Appalachia with holiday-themed rewards and waterlogged gifts."
+   "description": "Holiday-themed Scorched creatures appear across Appalachia with special rewards."
   },
   {
    "id": "30cf0acd44fe",
@@ -139,7 +137,7 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Earn double experience points from all activities including combat, quests, and events."
+   "description": "Earn double experience points during this holiday weekend event."
   }
  ],
  "season": {
