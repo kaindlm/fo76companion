@@ -1,50 +1,44 @@
 {
- "updated": "2026-12-02T17:18:38.635077+00:00",
+ "updated": "2026-12-03T18:56:15.743030+00:00",
  "daily": {
-  "period_start": "2026-12-02T12:00:00-05:00",
-  "resets_at": "2026-12-03T12:00:00-05:00",
+  "period_start": "2026-12-03T12:00:00-05:00",
+  "resets_at": "2026-12-04T12:00:00-05:00",
   "items": [
    {
-    "id": "b25355a7722f",
-    "title": "Drink Purified Water",
-    "detail": "Collect from C.A.M.P. water purifier or check chem boxes",
-    "score": 250
+    "id": "f61cdc61c931",
+    "title": "Chew some Bubblegum",
+    "detail": "Open a perk card pack or collect from a Whitespring Robo Butler Collectron.",
+    "score": 1
    },
    {
-    "id": "885a2f8329b2",
-    "title": "Complete an Event or Activity",
-    "detail": "Fast travel to yellow Event icon on map or join an Activity",
-    "score": 250
+    "id": "bdb3b7479623",
+    "title": "Complete a Daily Operation!",
+    "detail": "Join or start a Daily Ops public team and complete the instance.",
+    "score": null
    },
    {
-    "id": "b6d91592a22c",
-    "title": "Craft or Scrap Armor",
-    "detail": "Craft basic armor at any armor workbench or scrap looted armor",
-    "score": 250
+    "id": "d78c2cbc7b8e",
+    "title": "Cook Mole Rat Chunks",
+    "detail": "Cook at a Cooking Station using Mole Rat Meat and Wood.",
+    "score": 3
    },
    {
-    "id": "983d6518dc77",
-    "title": "Cripple a Human's Head",
-    "detail": "Fast travel to Point Pleasant or Lucky Hole Mine for Cultists",
-    "score": 250
+    "id": "117c5109ddc5",
+    "title": "Kill a Mole Rat",
+    "detail": "Fast travel to Hillfolk Hotdogs for reliable spawns.",
+    "score": 5
    },
    {
-    "id": "e3e4aa0617cd",
-    "title": "Kill a Deathclaw",
-    "detail": "Two Deathclaws spawn at Abandoned Waste Dump; aim for belly",
-    "score": 250
+    "id": "25baa2ed10f0",
+    "title": "Kill an Enemy with any Energy Weapon",
+    "detail": "Use laser rifles, plasma guns, or similar weapons at Vault-Tec Agricultural Research Center.",
+    "score": 8
    },
    {
-    "id": "2a978bad8f1b",
-    "title": "Kill a Scorched",
-    "detail": "Fast travel to Wavy Willard's Water Park for reliable spawns",
-    "score": 250
-   },
-   {
-    "id": "e5e64fb260ad",
-    "title": "Scrap junk to produce Glass",
-    "detail": "Craft Bulk Glass at Tinker's Workbench then scrap it",
-    "score": 250
+    "id": "71fb77f961ac",
+    "title": "Scrap junk to produce Acid",
+    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it.",
+    "score": 5
    }
   ]
  },
@@ -53,64 +47,58 @@
   "resets_at": "2026-12-08T12:00:00-05:00",
   "items": [
    {
-    "id": "c64c1c727ca0",
-    "title": "Complete a Gold Star Daily Challenge!",
-    "detail": "Earn gold star on three separate days by completing six dailies each day",
-    "score": 1500
-   },
-   {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Place any decoration or C.A.M.P. piece from build menu",
-    "score": 1500
+    "detail": "Place a small decoration or C.A.M.P. piece from the build menu.",
+    "score": 25
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Collect from C.A.M.P. machines or loot basement at Sunday Brothers' Cabin",
-    "score": 1500
+    "detail": "Gather from collectrons or loot basement shelves at Sunday Brothers' Cabin.",
+    "score": 20
    },
    {
     "id": "ce9123562b80",
     "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Collect from Nuka-Cola Collectron Station at C.A.M.P.",
-    "score": 1500
+    "detail": "Use a Nuka-Cola Collectron Station or program any Collectron for Nuka-Cola.",
+    "score": 20
    },
    {
     "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Public Events spawn server-wide every 20 minutes",
-    "score": 1500
+    "detail": "Participate in any public event or activity.",
+    "score": 3
    },
    {
     "id": "c5bbfaff522c",
     "title": "Craft Bulk Wood",
-    "detail": "Craft at Tinker's Workbench using Wood scraps and Plastic",
-    "score": 1500
+    "detail": "Craft at a Tinker's Workbench using Wood scraps and Plastic.",
+    "score": 3
    },
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Collect Nuka-Cola from Collectron Station then drink it",
-    "score": 1500
+    "detail": "Obtain Nuka-Cola from a Collectron and consume it.",
+    "score": 25
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Kill bees at Giant Teapot or Cave Crickets at Tanagra Town",
-    "score": 1500
+    "detail": "Hunt insects at Giant Teapot or Tanagra Town cave.",
+    "score": 30
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Fast travel to Wavy Willard's Water Park for reliable spawns",
-    "score": 1500
+    "detail": "Hunt at Wavy Willard's Water Park for reliable spawns.",
+    "score": 30
    },
    {
     "id": "992e7c4ba2dc",
     "title": "Scrap junk to produce Acid",
-    "detail": "Craft Bulk Acid at Tinker's Workbench then scrap it",
-    "score": 1500
+    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it.",
+    "score": 15
    }
   ]
  },
@@ -118,10 +106,10 @@
   {
    "id": "d37fd4924971",
    "name": "Treasure Hunter and Double Mutations",
-   "type": "weekend",
+   "type": "other",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Limited-time event with Treasure Hunter rewards and double mutation spawns."
+   "description": "Hunt Treasure Hunters and take advantage of double mutation effects."
   },
   {
    "id": "eab26cc5304a",
@@ -129,7 +117,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Holiday-themed Scorched creatures appear across Appalachia with special rewards."
+   "description": "Fight holiday-themed Scorched creatures and collect festive rewards."
   },
   {
    "id": "30cf0acd44fe",
@@ -137,13 +125,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Earn double experience points during this holiday weekend event."
+   "description": "Earn experience points at double rate during this weekend event."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-02-28"
+  "ends": "2027-02-01"
  },
  "sources": [
   {
