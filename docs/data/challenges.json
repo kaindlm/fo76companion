@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:24:11.336787+00:00",
+ "updated": "2026-12-04T10:57:55.876976+00:00",
  "daily": {
   "period_start": "2026-12-03T12:00:00-05:00",
   "resets_at": "2026-12-04T12:00:00-05:00",
@@ -7,37 +7,43 @@
    {
     "id": "f61cdc61c931",
     "title": "Chew some Bubblegum",
-    "detail": "Open a perk card pack or collect from Whitespring Robo Butler Collectron",
+    "detail": "Open a perk card pack and chew it, or collect from a Collectron station.",
+    "score": 1
+   },
+   {
+    "id": "b6a9d55ba3b8",
+    "title": "Collect Salt or Pepper",
+    "detail": "Collect from a Spice Rack in C.A.M.P. or find at Helvetia on tables and kitchen counters.",
     "score": 1
    },
    {
     "id": "bdb3b7479623",
     "title": "Complete a Daily Operation!",
-    "detail": "Join a Daily Ops public team and complete the instance",
-    "score": null
+    "detail": "Join or start a Daily Ops public team and complete the Daily Operation instance.",
+    "score": 1
    },
    {
     "id": "d78c2cbc7b8e",
     "title": "Cook Mole Rat Chunks",
-    "detail": "Cook at a Cooking Station using Mole Rat Meat and Wood",
+    "detail": "Cook at a Cooking Station; requires 1 Mole Rat Meat and 1 Wood per chunk.",
     "score": 3
    },
    {
     "id": "117c5109ddc5",
     "title": "Kill a Mole Rat",
-    "detail": "Reliable spawn at Hillfolk Hotdogs in the Forest region",
+    "detail": "Fast travel to Hillfolk Hotdogs for reliable spawns up to five Mole Rats.",
     "score": 5
    },
    {
     "id": "25baa2ed10f0",
     "title": "Kill an Enemy with any Energy Weapon",
-    "detail": "Head to Vault-Tec Agricultural Research Center for robot spawns",
+    "detail": "Use laser rifles, plasma guns, or other energy weapons at Vault-Tec Agricultural Research Center.",
     "score": 8
    },
    {
     "id": "71fb77f961ac",
     "title": "Scrap junk to produce Acid",
-    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it",
+    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it.",
     "score": 5
    }
   ]
@@ -49,56 +55,62 @@
    {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Place any small decoration or C.A.M.P. piece from the build menu",
+    "detail": "Fast travel to your C.A.M.P. or claim a workshop, then place any small decoration or building piece.",
     "score": 25
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Collect from Atom Shop items or find in Sunday Brothers' Cabin basement",
+    "detail": "Collect from Atom Shop items like Weenie Wagon or Popcorn Machine, or find items in Sunday Brothers' Cabin basement.",
     "score": 20
    },
    {
     "id": "ce9123562b80",
     "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Use a Nuka-Cola Collectron Station if available",
+    "detail": "Use a Nuka-Cola Collectron Station at your C.A.M.P. or program any Collectron for Nuka-Cola.",
     "score": 20
    },
    {
     "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Participate in any public event or activity available on the map",
+    "detail": "Participate in any public event or activity that appears on the map.",
     "score": 3
    },
    {
     "id": "c5bbfaff522c",
     "title": "Craft Bulk Wood",
-    "detail": "Craft at a Tinker's Workbench using wood scraps and plastic",
+    "detail": "Craft at a Tinker's Workbench using wood scraps and plastic.",
     "score": 3
    },
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Collect and consume Nuka-Cola from a Collectron or other source",
+    "detail": "Obtain Nuka-Cola from a Collectron Station and drink it.",
     "score": 25
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Kill bees at Giant Teapot or cave crickets at Tanagra Town",
+    "detail": "Kill bees at Giant Teapot during Strange Brew quest or cave crickets at Tanagra Town.",
     "score": 30
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Hunt Scorched at Wavy Willard's Water Park in Toxic Valley",
+    "detail": "Fast travel to Wavy Willard's Water Park for reliable Scorched spawns.",
     "score": 30
    },
    {
     "id": "992e7c4ba2dc",
     "title": "Scrap junk to produce Acid",
-    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it",
+    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it.",
     "score": 15
+   },
+   {
+    "id": "c64c1c727ca0",
+    "title": "Complete a Gold Star Daily Challenge!",
+    "detail": "Earn the daily Gold Star on three separate days during the week.",
+    "score": null
    }
   ]
  },
@@ -109,7 +121,7 @@
    "type": "other",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Hunt for treasure and encounter doubled mutation effects on enemies."
+   "description": "Treasure Hunter event with double mutation spawns available on servers."
   },
   {
    "id": "eab26cc5304a",
@@ -117,7 +129,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Special holiday-themed Scorched creatures appear across Appalachia with seasonal rewards."
+   "description": "Holiday-themed Scorched creatures appear with special rewards and waterlogged gifts."
   },
   {
    "id": "30cf0acd44fe",
@@ -125,13 +137,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Earn experience points at double rate during this festive weekend event."
+   "description": "Experience points earned are doubled for all activities and progression."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-02-01"
+  "ends": "2027-02-28"
  },
  "sources": [
   {
