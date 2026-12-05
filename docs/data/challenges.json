@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:59:17.177861+00:00",
+ "updated": "2026-12-05T03:27:50.593093+00:00",
  "daily": {
   "period_start": "2026-12-04T12:00:00-05:00",
   "resets_at": "2026-12-05T12:00:00-05:00",
@@ -25,7 +25,7 @@
    {
     "id": "119c8b7e75cf",
     "title": "Eat a box of InstaMash",
-    "detail": "Consume after collecting from same locations",
+    "detail": "Consume InstaMash from Pip-Boy after collecting",
     "score": 1
    },
    {
@@ -37,13 +37,13 @@
    {
     "id": "6104755da1a7",
     "title": "Kill an Enemy with any Shotgun",
-    "detail": "Eastern Regional Penitentiary has close-range corridors ideal for shotguns",
+    "detail": "Eastern Regional Penitentiary has reliable Feral Ghoul spawns",
     "score": 8
    },
    {
     "id": "82206d9e8fe3",
     "title": "Travel on foot (KM)",
-    "detail": "Sprint on foot without fast travel; run north from Vault-Tec Agricultural Research Center",
+    "detail": "Sprint on foot without fast travel; avoid encumbered state",
     "score": 10
    }
   ]
@@ -55,13 +55,13 @@
    {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Place any small decoration or build piece at your C.A.M.P. or claimed workshop",
+    "detail": "Place any small decoration or structure piece",
     "score": 25
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Use C.A.M.P. machines or loot basement at Sunday Brothers' Cabin in the Mire",
+    "detail": "Use C.A.M.P. machines or loot from Sunday Brothers' Cabin basement",
     "score": 20
    },
    {
@@ -73,31 +73,31 @@
    {
     "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Join any public event or activity available on map",
+    "detail": "Public Events spawn every 20 minutes server-wide",
     "score": 3
    },
    {
     "id": "c5bbfaff522c",
     "title": "Craft Bulk Wood",
-    "detail": "Use Tinker's Workbench at C.A.M.P. or Whitespring Resort",
+    "detail": "Use Tinker's Workbench with Wood scraps and Plastic",
     "score": 3
    },
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Collect from Nuka-Cola Collectron Station and drink",
+    "detail": "Collect from Nuka-Cola Collectron then consume",
     "score": 25
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Giant Teapot or Tanagra Town cave",
+    "detail": "Complete Strange Brew quest at Giant Teapot or farm at Tanagra Town",
     "score": 30
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Wavy Willard's Water Park in Toxic Valley has reliable spawns",
+    "detail": "Wavy Willard's Water Park has reliable spawns",
     "score": 30
    },
    {
@@ -105,12 +105,6 @@
     "title": "Scrap junk to produce Acid",
     "detail": "Craft and scrap Bulk Acid at Tinker's Workbench",
     "score": 15
-   },
-   {
-    "id": "c64c1c727ca0",
-    "title": "Complete a Gold Star Daily Challenge!",
-    "detail": "Earn Gold Star on three separate days this week",
-    "score": 1500
    }
   ]
  },
@@ -118,10 +112,18 @@
   {
    "id": "d37fd4924971",
    "name": "Treasure Hunter and Double Mutations",
-   "type": "other",
+   "type": "weekend",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Treasure Hunter event alongside Double Mutations buff active throughout the period."
+   "description": "Hunt treasure and encounter doubled mutation spawns."
+  },
+  {
+   "id": "341d88aae308",
+   "name": "Murmrgh's Special Pick",
+   "type": "other",
+   "starts": "2026-12-10",
+   "ends": "2026-12-14",
+   "description": "Minerva's legendary weapons vendor offers rotating plans."
   },
   {
    "id": "eab26cc5304a",
@@ -129,7 +131,23 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Holiday-themed Scorched creatures appear across Appalachia with special rewards."
+   "description": "Fight holiday-themed Scorched enemies and collect gifts."
+  },
+  {
+   "id": "b5bbdebd6470",
+   "name": "Double SCORE, Caps-A-Plenty and Double Mutations",
+   "type": "weekend",
+   "starts": "2026-12-17",
+   "ends": "2026-12-21",
+   "description": "Earn double Scoreboard progress and caps with doubled mutations."
+  },
+  {
+   "id": "c3e833930e8d",
+   "name": "Minerva's Big Sale",
+   "type": "other",
+   "starts": "2026-12-17",
+   "ends": "2026-12-21",
+   "description": "Minerva offers expanded selection of plans and armor."
   },
   {
    "id": "30cf0acd44fe",
@@ -137,13 +155,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Earn double experience points on all activities during this weekend event."
+   "description": "Experience points earned are doubled during this period."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-02-01"
+  "ends": "2027-02-28"
  },
  "sources": [
   {
