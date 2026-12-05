@@ -1,49 +1,49 @@
 {
- "updated": "2026-12-05T03:27:50.593093+00:00",
+ "updated": "2026-12-05T23:21:00.477834+00:00",
  "daily": {
-  "period_start": "2026-12-04T12:00:00-05:00",
-  "resets_at": "2026-12-05T12:00:00-05:00",
+  "period_start": "2026-12-05T12:00:00-05:00",
+  "resets_at": "2026-12-06T12:00:00-05:00",
   "items": [
    {
-    "id": "e6b2fd776ad6",
-    "title": "Drink Tea",
-    "detail": "Use Company Tea machine at C.A.M.P. if available",
-    "score": 1
-   },
-   {
-    "id": "d42c0a8ce19f",
-    "title": "Collect Caps",
-    "detail": "Sell looted items to vendors for fastest completion",
-    "score": 250
-   },
-   {
-    "id": "0bba9ca60b28",
-    "title": "Collect a box of InstaMash",
-    "detail": "Check wooden shelves at Vault 51 Shelters or shack west of Mosstown",
-    "score": 1
-   },
-   {
-    "id": "119c8b7e75cf",
-    "title": "Eat a box of InstaMash",
-    "detail": "Consume InstaMash from Pip-Boy after collecting",
-    "score": 1
-   },
-   {
-    "id": "9f8aa631a249",
-    "title": "Kill Insects",
-    "detail": "Giant Teapot or Tanagra Town cave near top of tree",
+    "id": "aa1419055839",
+    "title": "Consume an Alcoholic Beverage",
+    "detail": "Get from a C.A.M.P. Brewing Vat or collect from another player's C.A.M.P.",
     "score": 5
    },
    {
-    "id": "6104755da1a7",
-    "title": "Kill an Enemy with any Shotgun",
-    "detail": "Eastern Regional Penitentiary has reliable Feral Ghoul spawns",
-    "score": 8
+    "id": "c2532f1c4554",
+    "title": "Collect Stimpaks or Chems",
+    "detail": "Craft diluted Stimpaks at a Chemistry Station with Purified Water for a quick option.",
+    "score": 5
    },
    {
-    "id": "82206d9e8fe3",
-    "title": "Travel on foot (KM)",
-    "detail": "Sprint on foot without fast travel; avoid encumbered state",
+    "id": "c92723345fb1",
+    "title": "Collect a Teddy Bear",
+    "detail": "Northeast of Knife Edge in a half-destroyed shack; use grenades to knock them down from the ledge.",
+    "score": 3
+   },
+   {
+    "id": "eb27367920f8",
+    "title": "Cripple a Blood Eagle's Leg",
+    "detail": "Fast travel to Dagger's Den and use V.A.T.S. to target the leg with a rifle.",
+    "score": 2
+   },
+   {
+    "id": "624087f5dca3",
+    "title": "Join a Team with another Player",
+    "detail": "Open the Social menu and join any public team.",
+    "score": 1
+   },
+   {
+    "id": "529c3d56dd1c",
+    "title": "Kill a Blood Eagle",
+    "detail": "Fast travel to Dagger's Den which holds up to 18 Blood Eagles; use V.A.T.S. to target the head.",
+    "score": 10
+   },
+   {
+    "id": "5825bf59d9b5",
+    "title": "Scrap junk to produce Wood",
+    "detail": "Craft Bulk Wood at a Tinker's Workbench and scrap it, or collect wood from fallen trees near Black Bear Lodge.",
     "score": 10
    }
   ]
@@ -55,55 +55,55 @@
    {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Place any small decoration or structure piece",
+    "detail": "Fast travel to your C.A.M.P. or claim a workshop, then place any small decoration or building piece.",
     "score": 25
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Use C.A.M.P. machines or loot from Sunday Brothers' Cabin basement",
+    "detail": "Use a C.A.M.P. Atom Shop item or collect from Sunday Brothers' Cabin basement with Picklock level one.",
     "score": 20
    },
    {
     "id": "ce9123562b80",
     "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Use Nuka-Cola Collectron Station if available",
+    "detail": "Use a Nuka-Cola Collectron Station if available, or set any Collectron to collect Nuka-Cola.",
     "score": 20
    },
    {
     "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Public Events spawn every 20 minutes server-wide",
+    "detail": "Public Events spawn server-wide every 20 minutes and can be fast-traveled to for free.",
     "score": 3
    },
    {
     "id": "c5bbfaff522c",
     "title": "Craft Bulk Wood",
-    "detail": "Use Tinker's Workbench with Wood scraps and Plastic",
+    "detail": "Craft at a Tinker's Workbench using Wood scraps and Plastic.",
     "score": 3
    },
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Collect from Nuka-Cola Collectron then consume",
+    "detail": "Collect Nuka-Cola from a Collectron Station in a C.A.M.P. and drink it.",
     "score": 25
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Complete Strange Brew quest at Giant Teapot or farm at Tanagra Town",
+    "detail": "Visit the Giant Teapot or Tanagra Town; use a jetpack to reach Cave Crickets at the top of the tree.",
     "score": 30
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Wavy Willard's Water Park has reliable spawns",
+    "detail": "Fast travel to Wavy Willard's Water Park for reliable Scorched spawns; use V.A.T.S. targeting the head.",
     "score": 30
    },
    {
     "id": "992e7c4ba2dc",
     "title": "Scrap junk to produce Acid",
-    "detail": "Craft and scrap Bulk Acid at Tinker's Workbench",
+    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it.",
     "score": 15
    }
   ]
@@ -112,10 +112,10 @@
   {
    "id": "d37fd4924971",
    "name": "Treasure Hunter and Double Mutations",
-   "type": "weekend",
+   "type": "other",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Hunt treasure and encounter doubled mutation spawns."
+   "description": "Limited-time event featuring Treasure Hunter enemies and double mutation spawns for increased rewards."
   },
   {
    "id": "341d88aae308",
@@ -123,7 +123,7 @@
    "type": "other",
    "starts": "2026-12-10",
    "ends": "2026-12-14",
-   "description": "Minerva's legendary weapons vendor offers rotating plans."
+   "description": "Murmrgh rotates her legendary crafting plans with special discounted offerings."
   },
   {
    "id": "eab26cc5304a",
@@ -131,7 +131,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Fight holiday-themed Scorched enemies and collect gifts."
+   "description": "Scorched enemies dressed in holiday attire spawn throughout Appalachia with festive rewards."
   },
   {
    "id": "b5bbdebd6470",
@@ -139,15 +139,7 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Earn double Scoreboard progress and caps with doubled mutations."
-  },
-  {
-   "id": "c3e833930e8d",
-   "name": "Minerva's Big Sale",
-   "type": "other",
-   "starts": "2026-12-17",
-   "ends": "2026-12-21",
-   "description": "Minerva offers expanded selection of plans and armor."
+   "description": "Triple bonus weekend with double Scoreboard progress, double caps rewards, and double mutations."
   },
   {
    "id": "30cf0acd44fe",
@@ -155,7 +147,7 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Experience points earned are doubled during this period."
+   "description": "Double experience points earned from all activities during this weekend event."
   }
  ],
  "season": {
