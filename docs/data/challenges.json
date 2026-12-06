@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:21:00.477834+00:00",
+ "updated": "2026-12-06T03:04:24.082448+00:00",
  "daily": {
   "period_start": "2026-12-05T12:00:00-05:00",
   "resets_at": "2026-12-06T12:00:00-05:00",
@@ -7,7 +7,7 @@
    {
     "id": "aa1419055839",
     "title": "Consume an Alcoholic Beverage",
-    "detail": "Get from a C.A.M.P. Brewing Vat or collect from another player's C.A.M.P.",
+    "detail": "Use a C.A.M.P. Brewing Vat or find one in another player's C.A.M.P.",
     "score": 5
    },
    {
@@ -19,7 +19,7 @@
    {
     "id": "c92723345fb1",
     "title": "Collect a Teddy Bear",
-    "detail": "Northeast of Knife Edge in a half-destroyed shack; use grenades to knock them down from the ledge.",
+    "detail": "Northeast of Knife Edge in a half-destroyed shack; use a grenade to knock them down from the ledge.",
     "score": 3
    },
    {
@@ -31,13 +31,13 @@
    {
     "id": "624087f5dca3",
     "title": "Join a Team with another Player",
-    "detail": "Open the Social menu and join any public team.",
+    "detail": "Open the Social menu and join any public team or accept a team invite.",
     "score": 1
    },
    {
     "id": "529c3d56dd1c",
     "title": "Kill a Blood Eagle",
-    "detail": "Fast travel to Dagger's Den which holds up to 18 Blood Eagles; use V.A.T.S. to target the head.",
+    "detail": "Dagger's Den can hold up to 18 Blood Eagles; use V.A.T.S. to target the head.",
     "score": 10
    },
    {
@@ -55,13 +55,13 @@
    {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Fast travel to your C.A.M.P. or claim a workshop, then place any small decoration or building piece.",
+    "detail": "Fast travel to your C.A.M.P. or take over a workshop, then place a small decoration or piece like a floor or stair.",
     "score": 25
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Use a C.A.M.P. Atom Shop item or collect from Sunday Brothers' Cabin basement with Picklock level one.",
+    "detail": "Collect from a C.A.M.P. Atom Shop item or visit Sunday Brothers' Cabin basement in the Mire (Picklock 1 required).",
     "score": 20
    },
    {
@@ -73,7 +73,7 @@
    {
     "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Public Events spawn server-wide every 20 minutes and can be fast-traveled to for free.",
+    "detail": "Public Events spawn server-wide every 20 minutes; find them on the map with yellow Event icons.",
     "score": 3
    },
    {
@@ -85,19 +85,19 @@
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Collect Nuka-Cola from a Collectron Station in a C.A.M.P. and drink it.",
+    "detail": "Obtain Nuka-Cola from a Collectron Station and drink it.",
     "score": 25
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Visit the Giant Teapot or Tanagra Town; use a jetpack to reach Cave Crickets at the top of the tree.",
+    "detail": "Visit the Giant Teapot or Tanagra Town; cave crickets and bees spawn reliably in these locations.",
     "score": 30
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Fast travel to Wavy Willard's Water Park for reliable Scorched spawns; use V.A.T.S. targeting the head.",
+    "detail": "Fast travel to Wavy Willard's Water Park for up to a dozen Scorched; use V.A.T.S. targeting the head.",
     "score": 30
    },
    {
@@ -115,15 +115,7 @@
    "type": "other",
    "starts": "2026-12-03",
    "ends": "2026-12-07",
-   "description": "Limited-time event featuring Treasure Hunter enemies and double mutation spawns for increased rewards."
-  },
-  {
-   "id": "341d88aae308",
-   "name": "Murmrgh's Special Pick",
-   "type": "other",
-   "starts": "2026-12-10",
-   "ends": "2026-12-14",
-   "description": "Murmrgh rotates her legendary crafting plans with special discounted offerings."
+   "description": "Treasure Hunter event with Double Mutations active across the server."
   },
   {
    "id": "eab26cc5304a",
@@ -131,15 +123,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Scorched enemies dressed in holiday attire spawn throughout Appalachia with festive rewards."
-  },
-  {
-   "id": "b5bbdebd6470",
-   "name": "Double SCORE, Caps-A-Plenty and Double Mutations",
-   "type": "weekend",
-   "starts": "2026-12-17",
-   "ends": "2026-12-21",
-   "description": "Triple bonus weekend with double Scoreboard progress, double caps rewards, and double mutations."
+   "description": "Limited-time event featuring holiday-themed Scorched enemies and gift rewards."
   },
   {
    "id": "30cf0acd44fe",
@@ -147,13 +131,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Double experience points earned from all activities during this weekend event."
+   "description": "Weekend event providing double experience points for all activities."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-02-28"
+  "ends": "2027-02-01"
  },
  "sources": [
   {
