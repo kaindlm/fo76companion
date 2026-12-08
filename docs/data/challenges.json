@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-07T03:07:50.387154+00:00",
+ "updated": "2026-12-08T05:44:12.157379+00:00",
  "daily": {
-  "period_start": "2026-12-06T12:00:00-05:00",
-  "resets_at": "2026-12-07T12:00:00-05:00",
+  "period_start": "2026-12-07T12:00:00-05:00",
+  "resets_at": "2026-12-08T12:00:00-05:00",
   "items": [
    {
-    "id": "9da4add5a3a1",
-    "title": "Scrap junk to produce Glass",
-    "detail": "Craft Bulk Glass at a Tinker's Workbench, then scrap it.",
-    "score": 10
-   },
-   {
-    "id": "74264764cb7e",
-    "title": "Complete a Daily Quest",
-    "detail": "Cop a Squatter at Watoga Emergency Services is a quick option.",
-    "score": null
-   },
-   {
-    "id": "bf1bd1621766",
-    "title": "Craft a Grenade, Mine, or Thrown Weapon",
-    "detail": "Use a Tinker's Workbench or Weapons Workbench at your C.A.M.P. or Whitespring Resort.",
+    "id": "68529c93bbfa",
+    "title": "Scrap Pre-War Money",
+    "detail": "Check a Shredder at your C.A.M.P. or loot cash registers and safes at Camden Park or Wavy Willard's Water Park.",
     "score": 5
    },
    {
-    "id": "4ce8b9204645",
-    "title": "Cripple a Mirelurk's Limb",
-    "detail": "Fast travel to Spruce Knob Lake and use V.A.T.S. to target limbs.",
+    "id": "2cdd31e72bed",
+    "title": "Collect a can of Cajun Rice & Beans",
+    "detail": "South Mountain Lookout has up to four cans on metal shelves inside the wooden shack at the foot of the tower.",
     "score": 2
    },
    {
-    "id": "d4fba20d4a02",
-    "title": "Eat a box of Dandy Boy Apples",
-    "detail": "Find them at Vault 51 Shelters Claim Center or from a Whitespring Robo Butler Collectron.",
+    "id": "2e0a10e7a63c",
+    "title": "Drink Tea",
+    "detail": "Use a Company Tea machine at your C.A.M.P. or find one elsewhere to collect and drink tea quickly.",
+    "score": 25
+   },
+   {
+    "id": "6e07d5e08c4a",
+    "title": "Eat a can of Cajun Rice & Beans",
+    "detail": "Collect a can from South Mountain Lookout and eat it from your Pip-Boy's food section.",
     "score": 1
    },
    {
-    "id": "988b205a76ae",
-    "title": "Kill a Mirelurk",
-    "detail": "Spruce Knob Lake has reliable spawns; target the head with V.A.T.S.",
+    "id": "b81be61b2fcd",
+    "title": "Kill a Canine",
+    "detail": "Autumn Acre Cabin is a reliable spawn location for up to six Canines.",
     "score": 5
    },
    {
-    "id": "63c554e52e96",
-    "title": "Rank up a Perk Card",
-    "detail": "Combine two identical perk cards in your Pip-Boy SPECIAL menu.",
-    "score": 1
+    "id": "fceb041b9357",
+    "title": "Kill a Cultist",
+    "detail": "Point Pleasant has a reliable spawn of up to 34 Cultists.",
+    "score": 10
+   },
+   {
+    "id": "e24dd2e781e1",
+    "title": "Use Photomode in a Teammate's C.A.M.P.",
+    "detail": "Join a public team and fast travel to a teammate's C.A.M.P., then open Photomode overlay to take a photo.",
+    "score": null
    }
   ]
  },
@@ -55,83 +55,67 @@
    {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Place any small decoration like a floor or stair piece at your C.A.M.P. or a claimed workshop.",
+    "detail": "Fast travel to your C.A.M.P. or claim a workshop, then place any small decoration or building piece.",
     "score": 25
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Collect from C.A.M.P. vendors or find items in Sunday Brothers' Cabin basement.",
+    "detail": "Use a C.A.M.P. machine or visit Sunday Brothers' Cabin basement for canned pre-war foods.",
     "score": 20
    },
    {
     "id": "ce9123562b80",
     "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Use a Nuka-Cola Collectron Station if available, or find them at The Whitespring Resort.",
+    "detail": "Use a Nuka-Cola Collectron Station at your C.A.M.P. or program any Collectron for Nuka-Cola.",
     "score": 20
    },
    {
     "id": "24ad2261e20f",
     "title": "Complete an Event or Activity",
-    "detail": "Public Events spawn server-wide every 20 minutes and show on the map with yellow icons.",
+    "detail": "Public events spawn server-wide every 20 minutes and show on the map with yellow Event icons.",
     "score": 3
    },
    {
     "id": "c5bbfaff522c",
     "title": "Craft Bulk Wood",
-    "detail": "Craft at a Tinker's Workbench using Wood scraps and Plastic.",
+    "detail": "Craft Bulk Wood at a Tinker's Workbench using wood scraps and plastic.",
     "score": 3
    },
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Obtain Nuka-Cola from a Collectron Station and drink it.",
+    "detail": "Collect Nuka-Cola from a Collectron Station in a C.A.M.P. and drink it.",
     "score": 25
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Giant Teapot or Tanagra Town cave have reliable insect spawns.",
+    "detail": "Visit the Giant Teapot or Tanagra Town for reliable insect spawns, or complete the Strange Brew Daily Quest.",
     "score": 30
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Wavy Willard's Water Park in Toxic Valley has up to a dozen Scorched.",
+    "detail": "Wavy Willard's Water Park has up to a dozen Scorched available for elimination.",
     "score": 30
    },
    {
     "id": "992e7c4ba2dc",
     "title": "Scrap junk to produce Acid",
-    "detail": "Craft Bulk Acid at a Tinker's Workbench, then scrap it.",
+    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it.",
     "score": 15
    }
   ]
  },
  "events": [
   {
-   "id": "d37fd4924971",
-   "name": "Treasure Hunter and Double Mutations",
-   "type": "weekend",
-   "starts": "2026-12-03",
-   "ends": "2026-12-07",
-   "description": "Hunt for treasure and encounter double mutation spawns during this event weekend."
-  },
-  {
-   "id": "ef675c585c63",
-   "name": "Minerva (List 11)",
-   "type": "other",
-   "starts": "2026-12-07",
-   "ends": "2026-12-09",
-   "description": "Minerva offers plans and equipment for sale using Gold bullion currency."
-  },
-  {
    "id": "341d88aae308",
    "name": "Murmrgh's Special Pick",
    "type": "other",
    "starts": "2026-12-10",
    "ends": "2026-12-14",
-   "description": "Murmrgh rotates her legendary crafting and legendary exchange offerings."
+   "description": "Murmrgh offers a rotating selection of legendary weapon and armor crafting plans."
   },
   {
    "id": "eab26cc5304a",
@@ -139,7 +123,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Scorched enemies spawn with holiday themes offering unique seasonal rewards."
+   "description": "Limited-time event featuring holiday-themed Scorched enemies with special rewards."
   },
   {
    "id": "b5bbdebd6470",
@@ -147,7 +131,7 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Earn double Scoreboard progress, caps rewards, and encounter double mutations."
+   "description": "Weekend event offering double SCORE gains, increased caps rewards, and double mutation rates."
   },
   {
    "id": "f4366d388c9b",
@@ -155,7 +139,7 @@
    "type": "other",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Minerva offers expanded selection of plans and equipment at discount prices."
+   "description": "Minerva offers a large selection of rare plans and crafting materials at discounted gold prices."
   },
   {
    "id": "30cf0acd44fe",
@@ -163,13 +147,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Earn double experience points from all activities during this holiday weekend."
+   "description": "Holiday weekend event with doubled experience point gains for all activities."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-01-27"
+  "ends": "2027-01-29"
  },
  "sources": [
   {
