@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:44:12.157379+00:00",
+ "updated": "2026-12-08T07:27:51.092204+00:00",
  "daily": {
   "period_start": "2026-12-07T12:00:00-05:00",
   "resets_at": "2026-12-08T12:00:00-05:00",
@@ -7,7 +7,7 @@
    {
     "id": "68529c93bbfa",
     "title": "Scrap Pre-War Money",
-    "detail": "Check a Shredder at your C.A.M.P. or loot cash registers and safes at Camden Park or Wavy Willard's Water Park.",
+    "detail": "Loot cash registers and safes at Camden Park or Wavy Willard's Water Park, or use a Shredder at your C.A.M.P.",
     "score": 5
    },
    {
@@ -19,32 +19,32 @@
    {
     "id": "2e0a10e7a63c",
     "title": "Drink Tea",
-    "detail": "Use a Company Tea machine at your C.A.M.P. or find one elsewhere to collect and drink tea quickly.",
+    "detail": "Collect from a Company Tea machine at your C.A.M.P. if available, then drink it.",
     "score": 25
    },
    {
     "id": "6e07d5e08c4a",
     "title": "Eat a can of Cajun Rice & Beans",
-    "detail": "Collect a can from South Mountain Lookout and eat it from your Pip-Boy's food section.",
+    "detail": "Find cans at South Mountain Lookout, then consume from your Pip-Boy's food section.",
     "score": 1
    },
    {
     "id": "b81be61b2fcd",
     "title": "Kill a Canine",
-    "detail": "Autumn Acre Cabin is a reliable spawn location for up to six Canines.",
+    "detail": "Fast travel to Autumn Acre Cabin for a reliable spawn of up to six Canines.",
     "score": 5
    },
    {
     "id": "fceb041b9357",
     "title": "Kill a Cultist",
-    "detail": "Point Pleasant has a reliable spawn of up to 34 Cultists.",
+    "detail": "Point Pleasant has a reliable spawn of up to 34 Cultists; target the head with V.A.T.S.",
     "score": 10
    },
    {
     "id": "e24dd2e781e1",
     "title": "Use Photomode in a Teammate's C.A.M.P.",
-    "detail": "Join a public team and fast travel to a teammate's C.A.M.P., then open Photomode overlay to take a photo.",
-    "score": null
+    "detail": "Join a public team, fast travel to a teammate's C.A.M.P., and open Photomode to take a photo.",
+    "score": 1
    }
   ]
  },
@@ -55,19 +55,19 @@
    {
     "id": "3f0bb2e7e821",
     "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Fast travel to your C.A.M.P. or claim a workshop, then place any small decoration or building piece.",
+    "detail": "Fast travel to your C.A.M.P. or take over a workshop, then place any small decoration or structure piece.",
     "score": 25
    },
    {
     "id": "7a5365763b73",
     "title": "Collect Pre-war Food",
-    "detail": "Use a C.A.M.P. machine or visit Sunday Brothers' Cabin basement for canned pre-war foods.",
+    "detail": "Collect from a Weenie Wagon, Popcorn Machine, or Cookie Jar at your C.A.M.P., or find items in Sunday Brothers' Cabin basement.",
     "score": 20
    },
    {
     "id": "ce9123562b80",
     "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Use a Nuka-Cola Collectron Station at your C.A.M.P. or program any Collectron for Nuka-Cola.",
+    "detail": "Use a Nuka-Cola Collectron Station at your C.A.M.P. or program any Collectron if you own the Nuka-Cola version.",
     "score": 20
    },
    {
@@ -79,31 +79,31 @@
    {
     "id": "c5bbfaff522c",
     "title": "Craft Bulk Wood",
-    "detail": "Craft Bulk Wood at a Tinker's Workbench using wood scraps and plastic.",
+    "detail": "Craft at a Tinker's Workbench using wood scraps and plastic at your C.A.M.P. or Whitespring Resort.",
     "score": 3
    },
    {
     "id": "4d3d184b4888",
     "title": "Drink Nuka-Cola",
-    "detail": "Collect Nuka-Cola from a Collectron Station in a C.A.M.P. and drink it.",
+    "detail": "Collect Nuka-Cola from a Collectron Station and drink it from your Pip-Boy.",
     "score": 25
    },
    {
     "id": "bf93f910dca1",
     "title": "Kill Insects",
-    "detail": "Visit the Giant Teapot or Tanagra Town for reliable insect spawns, or complete the Strange Brew Daily Quest.",
+    "detail": "Visit the Giant Teapot and start the Strange Brew daily quest with Sweetwater to find bees, or go to Tanagra Town for cave crickets.",
     "score": 30
    },
    {
     "id": "9c576faa2904",
     "title": "Kill a Scorched",
-    "detail": "Wavy Willard's Water Park has up to a dozen Scorched available for elimination.",
+    "detail": "Fast travel to Wavy Willard's Water Park for up to a dozen Scorched; target the head with V.A.T.S.",
     "score": 30
    },
    {
     "id": "992e7c4ba2dc",
     "title": "Scrap junk to produce Acid",
-    "detail": "Craft Bulk Acid at a Tinker's Workbench and scrap it.",
+    "detail": "Craft Bulk Acid at a Tinker's Workbench using the appropriate materials, then scrap it.",
     "score": 15
    }
   ]
@@ -115,7 +115,7 @@
    "type": "other",
    "starts": "2026-12-10",
    "ends": "2026-12-14",
-   "description": "Murmrgh offers a rotating selection of legendary weapon and armor crafting plans."
+   "description": "The legendary vendor Murmrgh offers a rotating selection of unique legendary weapon and armor plans."
   },
   {
    "id": "eab26cc5304a",
@@ -123,7 +123,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Limited-time event featuring holiday-themed Scorched enemies with special rewards."
+   "description": "Fight holiday-themed scorched enemies to earn unique seasonal rewards and waterlogged gifts."
   },
   {
    "id": "b5bbdebd6470",
@@ -131,15 +131,7 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Weekend event offering double SCORE gains, increased caps rewards, and double mutation rates."
-  },
-  {
-   "id": "f4366d388c9b",
-   "name": "Minerva's Big Sale (List 12)",
-   "type": "other",
-   "starts": "2026-12-17",
-   "ends": "2026-12-21",
-   "description": "Minerva offers a large selection of rare plans and crafting materials at discounted gold prices."
+   "description": "Earn double scoreboard progress, caps rewards, and encounter double mutation spawns during this bonus weekend."
   },
   {
    "id": "30cf0acd44fe",
@@ -147,13 +139,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Holiday weekend event with doubled experience point gains for all activities."
+   "description": "Level up faster with double experience gain across all activities and content."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-01-29"
+  "ends": "2027-01-26"
  },
  "sources": [
   {
