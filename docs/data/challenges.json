@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:49:26.142448+00:00",
+ "updated": "2026-12-09T06:31:49.865078+00:00",
  "daily": {
   "period_start": "2026-12-08T12:00:00-05:00",
   "resets_at": "2026-12-09T12:00:00-05:00",
@@ -19,37 +19,37 @@
    {
     "id": "f9dd6c518401",
     "title": "Collect a block of Vegetarian Ham",
-    "detail": "Picnic table at Lake Reynolds or South Mountain Lookout",
+    "detail": "Lake Reynolds picnic table or South Mountain Lookout",
     "score": null
    },
    {
     "id": "ed8a7fb9af7d",
     "title": "Eat a Vegetable",
     "detail": "Harvest and eat raw vegetables like Tato, Corn, or Razorgrain",
-    "score": 10
+    "score": null
    },
    {
     "id": "2a6d2e3621cf",
     "title": "Eat a block of Vegetarian Ham",
-    "detail": "Pick up at Lake Reynolds and consume from Pip-Boy",
+    "detail": "Lake Reynolds picnic table or South Mountain Lookout",
     "score": null
    },
    {
     "id": "baa81ce6120d",
     "title": "Kill a Brahmin",
-    "detail": "Pen near The Wayward or Flatwoods town center",
+    "detail": "Flatwoods has the densest cluster near the church",
     "score": null
    },
    {
     "id": "209d488065c9",
     "title": "Kill a Mole Miner",
-    "detail": "Blackwater Mine has up to 25 spawns; use V.A.T.S. on the head",
+    "detail": "Blackwater Mine has up to 25 Mole Miners spawning inside and around",
     "score": 10
    },
    {
     "id": "a802b66afb76",
     "title": "Plant a Crop in a Workshop or C.A.M.P.",
-    "detail": "Plant harvested crops like Corn using Fertilizer",
+    "detail": "Plant Corn or other crops at your base",
     "score": null
    }
   ]
@@ -61,67 +61,81 @@
    {
     "id": "d88ab1278dcb",
     "title": "Collect Ballistic Ammo",
-    "detail": "Pull from stash or loot from enemies; Forward Station Tango is reliable",
-    "score": 60
+    "detail": "Pull from stash or loot from enemies using ballistic weapons",
+    "score": null
    },
    {
     "id": "7dfd1d565637",
     "title": "Collect a Beer Bottle",
-    "detail": "Highway Town Bounty Board interior has up to 34 empty bottles",
-    "score": 30
+    "detail": "Highway Town Bounty Board or Last Resort has up to 34 empty bottles",
+    "score": null
    },
    {
     "id": "dc489b56408f",
     "title": "Complete a Daily Operation!",
-    "detail": "Easier with a team; Daily Ops public team recommended",
-    "score": 3
+    "detail": "Easier with a team; Daily Ops rotates enemy factions and mutations daily",
+    "score": null
    },
    {
     "id": "56b91ede7524",
     "title": "Craft any Chems",
-    "detail": "Stimpak Diluted is fastest with minimal ingredients",
-    "score": 6
+    "detail": "Stimpak Diluted is fastest, requiring one Stimpak and two Purified Water",
+    "score": null
    },
    {
     "id": "6e8c670af3b5",
     "title": "Destroy a Robot",
-    "detail": "RobCo Research Center has dependable spawns; use energy weapons",
-    "score": 30
+    "detail": "RobCo Research Center has dependable robot spawns",
+    "score": null
    },
    {
     "id": "7765a808ee3b",
     "title": "Kill a Mole Miner",
-    "detail": "Blackwater Mine with up to 25 spawns is fastest",
+    "detail": "Blackwater Mine has up to 25 Mole Miners spawning inside and around",
     "score": 30
    },
    {
     "id": "fc9dfad92fe5",
     "title": "Scrap a Pipe Gun",
-    "detail": "Craft a low level Pipe Gun and scrap it at Weapons Workbench",
-    "score": 20
+    "detail": "Craft a low level Pipe Gun at a Weapons Workbench and scrap it",
+    "score": null
    },
    {
     "id": "72f475e1f918",
     "title": "Scrap junk to produce Aluminum",
-    "detail": "Craft and scrap Bulk Aluminum at a Tinker's Workbench",
-    "score": 15
+    "detail": "Craft Bulk Aluminum at a Tinker's Workbench and scrap it",
+    "score": null
    },
    {
     "id": "0ff3e0b46a79",
     "title": "Scrap junk to produce Steel",
-    "detail": "Craft and scrap Bulk Steel at a Tinker's Workbench",
+    "detail": "Craft Bulk Steel at a Tinker's Workbench and scrap it",
     "score": 30
+   },
+   {
+    "id": "8b197c29d4a7",
+    "title": "Complete a Gold Star Daily Challenge!",
+    "detail": "Earn the daily Gold Star on three separate days during the week",
+    "score": null
    }
   ]
  },
  "events": [
+  {
+   "id": "341d88aae308",
+   "name": "Murmrgh's Special Pick",
+   "type": "other",
+   "starts": "2026-12-10",
+   "ends": "2026-12-14",
+   "description": "Legendary crafting vendor Murmrgh offers a rotating selection of special legendary items."
+  },
   {
    "id": "eab26cc5304a",
    "name": "Holiday Scorched",
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Spooky scorched event with seasonal rewards and holiday-themed items to collect."
+   "description": "Limited-time event featuring spooky scorched enemies and holiday-themed rewards."
   },
   {
    "id": "b5bbdebd6470",
@@ -129,7 +143,15 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Triple gameplay bonus weekend with doubled Scoreboard progress, caps earnings, and mutation rates."
+   "description": "Earn double SCORE progress, increased caps rewards, and double mutation chance from Daily Operations."
+  },
+  {
+   "id": "c3e833930e8d",
+   "name": "Minerva's Big Sale",
+   "type": "other",
+   "starts": "2026-12-17",
+   "ends": "2026-12-21",
+   "description": "Minerva offers a large inventory of rare plans and items for Fallout 1st members."
   },
   {
    "id": "30cf0acd44fe",
@@ -137,13 +159,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Holiday double experience weekend for accelerated leveling and progression."
+   "description": "Earn double experience points from all activities across Appalachia."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-02-28"
+  "ends": "2027-02-01"
  },
  "sources": [
   {
