@@ -1,129 +1,127 @@
 {
- "updated": "2026-12-08T07:27:51.092204+00:00",
+ "updated": "2026-12-09T02:49:26.142448+00:00",
  "daily": {
-  "period_start": "2026-12-07T12:00:00-05:00",
-  "resets_at": "2026-12-08T12:00:00-05:00",
+  "period_start": "2026-12-08T12:00:00-05:00",
+  "resets_at": "2026-12-09T12:00:00-05:00",
   "items": [
    {
-    "id": "68529c93bbfa",
-    "title": "Scrap Pre-War Money",
-    "detail": "Loot cash registers and safes at Camden Park or Wavy Willard's Water Park, or use a Shredder at your C.A.M.P.",
+    "id": "73208265780e",
+    "title": "Harvest a Firecap",
+    "detail": "Dense cluster near Slocum's Joe heading north toward Gorge Junkyard",
     "score": 5
    },
    {
-    "id": "2cdd31e72bed",
-    "title": "Collect a can of Cajun Rice & Beans",
-    "detail": "South Mountain Lookout has up to four cans on metal shelves inside the wooden shack at the foot of the tower.",
-    "score": 2
-   },
-   {
-    "id": "2e0a10e7a63c",
-    "title": "Drink Tea",
-    "detail": "Collect from a Company Tea machine at your C.A.M.P. if available, then drink it.",
-    "score": 25
-   },
-   {
-    "id": "6e07d5e08c4a",
-    "title": "Eat a can of Cajun Rice & Beans",
-    "detail": "Find cans at South Mountain Lookout, then consume from your Pip-Boy's food section.",
-    "score": 1
-   },
-   {
-    "id": "b81be61b2fcd",
-    "title": "Kill a Canine",
-    "detail": "Fast travel to Autumn Acre Cabin for a reliable spawn of up to six Canines.",
+    "id": "cd0115466e05",
+    "title": "Scrap junk to produce Adhesive",
+    "detail": "Craft Bulk Adhesive at a Tinker's Workbench and scrap it",
     "score": 5
    },
    {
-    "id": "fceb041b9357",
-    "title": "Kill a Cultist",
-    "detail": "Point Pleasant has a reliable spawn of up to 34 Cultists; target the head with V.A.T.S.",
+    "id": "f9dd6c518401",
+    "title": "Collect a block of Vegetarian Ham",
+    "detail": "Picnic table at Lake Reynolds or South Mountain Lookout",
+    "score": null
+   },
+   {
+    "id": "ed8a7fb9af7d",
+    "title": "Eat a Vegetable",
+    "detail": "Harvest and eat raw vegetables like Tato, Corn, or Razorgrain",
     "score": 10
    },
    {
-    "id": "e24dd2e781e1",
-    "title": "Use Photomode in a Teammate's C.A.M.P.",
-    "detail": "Join a public team, fast travel to a teammate's C.A.M.P., and open Photomode to take a photo.",
-    "score": 1
+    "id": "2a6d2e3621cf",
+    "title": "Eat a block of Vegetarian Ham",
+    "detail": "Pick up at Lake Reynolds and consume from Pip-Boy",
+    "score": null
+   },
+   {
+    "id": "baa81ce6120d",
+    "title": "Kill a Brahmin",
+    "detail": "Pen near The Wayward or Flatwoods town center",
+    "score": null
+   },
+   {
+    "id": "209d488065c9",
+    "title": "Kill a Mole Miner",
+    "detail": "Blackwater Mine has up to 25 spawns; use V.A.T.S. on the head",
+    "score": 10
+   },
+   {
+    "id": "a802b66afb76",
+    "title": "Plant a Crop in a Workshop or C.A.M.P.",
+    "detail": "Plant harvested crops like Corn using Fertilizer",
+    "score": null
    }
   ]
  },
  "weekly": {
-  "period_start": "2026-12-01T12:00:00-05:00",
-  "resets_at": "2026-12-08T12:00:00-05:00",
+  "period_start": "2026-12-08T12:00:00-05:00",
+  "resets_at": "2026-12-15T12:00:00-05:00",
   "items": [
    {
-    "id": "3f0bb2e7e821",
-    "title": "Build Anything in a Workshop or C.A.M.P.",
-    "detail": "Fast travel to your C.A.M.P. or take over a workshop, then place any small decoration or structure piece.",
-    "score": 25
+    "id": "d88ab1278dcb",
+    "title": "Collect Ballistic Ammo",
+    "detail": "Pull from stash or loot from enemies; Forward Station Tango is reliable",
+    "score": 60
    },
    {
-    "id": "7a5365763b73",
-    "title": "Collect Pre-war Food",
-    "detail": "Collect from a Weenie Wagon, Popcorn Machine, or Cookie Jar at your C.A.M.P., or find items in Sunday Brothers' Cabin basement.",
-    "score": 20
-   },
-   {
-    "id": "ce9123562b80",
-    "title": "Collect any flavor of Nuka-Cola",
-    "detail": "Use a Nuka-Cola Collectron Station at your C.A.M.P. or program any Collectron if you own the Nuka-Cola version.",
-    "score": 20
-   },
-   {
-    "id": "24ad2261e20f",
-    "title": "Complete an Event or Activity",
-    "detail": "Public events spawn server-wide every 20 minutes and show on the map with yellow Event icons.",
-    "score": 3
-   },
-   {
-    "id": "c5bbfaff522c",
-    "title": "Craft Bulk Wood",
-    "detail": "Craft at a Tinker's Workbench using wood scraps and plastic at your C.A.M.P. or Whitespring Resort.",
-    "score": 3
-   },
-   {
-    "id": "4d3d184b4888",
-    "title": "Drink Nuka-Cola",
-    "detail": "Collect Nuka-Cola from a Collectron Station and drink it from your Pip-Boy.",
-    "score": 25
-   },
-   {
-    "id": "bf93f910dca1",
-    "title": "Kill Insects",
-    "detail": "Visit the Giant Teapot and start the Strange Brew daily quest with Sweetwater to find bees, or go to Tanagra Town for cave crickets.",
+    "id": "7dfd1d565637",
+    "title": "Collect a Beer Bottle",
+    "detail": "Highway Town Bounty Board interior has up to 34 empty bottles",
     "score": 30
    },
    {
-    "id": "9c576faa2904",
-    "title": "Kill a Scorched",
-    "detail": "Fast travel to Wavy Willard's Water Park for up to a dozen Scorched; target the head with V.A.T.S.",
+    "id": "dc489b56408f",
+    "title": "Complete a Daily Operation!",
+    "detail": "Easier with a team; Daily Ops public team recommended",
+    "score": 3
+   },
+   {
+    "id": "56b91ede7524",
+    "title": "Craft any Chems",
+    "detail": "Stimpak Diluted is fastest with minimal ingredients",
+    "score": 6
+   },
+   {
+    "id": "6e8c670af3b5",
+    "title": "Destroy a Robot",
+    "detail": "RobCo Research Center has dependable spawns; use energy weapons",
     "score": 30
    },
    {
-    "id": "992e7c4ba2dc",
-    "title": "Scrap junk to produce Acid",
-    "detail": "Craft Bulk Acid at a Tinker's Workbench using the appropriate materials, then scrap it.",
+    "id": "7765a808ee3b",
+    "title": "Kill a Mole Miner",
+    "detail": "Blackwater Mine with up to 25 spawns is fastest",
+    "score": 30
+   },
+   {
+    "id": "fc9dfad92fe5",
+    "title": "Scrap a Pipe Gun",
+    "detail": "Craft a low level Pipe Gun and scrap it at Weapons Workbench",
+    "score": 20
+   },
+   {
+    "id": "72f475e1f918",
+    "title": "Scrap junk to produce Aluminum",
+    "detail": "Craft and scrap Bulk Aluminum at a Tinker's Workbench",
     "score": 15
+   },
+   {
+    "id": "0ff3e0b46a79",
+    "title": "Scrap junk to produce Steel",
+    "detail": "Craft and scrap Bulk Steel at a Tinker's Workbench",
+    "score": 30
    }
   ]
  },
  "events": [
-  {
-   "id": "341d88aae308",
-   "name": "Murmrgh's Special Pick",
-   "type": "other",
-   "starts": "2026-12-10",
-   "ends": "2026-12-14",
-   "description": "The legendary vendor Murmrgh offers a rotating selection of unique legendary weapon and armor plans."
-  },
   {
    "id": "eab26cc5304a",
    "name": "Holiday Scorched",
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Fight holiday-themed scorched enemies to earn unique seasonal rewards and waterlogged gifts."
+   "description": "Spooky scorched event with seasonal rewards and holiday-themed items to collect."
   },
   {
    "id": "b5bbdebd6470",
@@ -131,7 +129,7 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Earn double scoreboard progress, caps rewards, and encounter double mutation spawns during this bonus weekend."
+   "description": "Triple gameplay bonus weekend with doubled Scoreboard progress, caps earnings, and mutation rates."
   },
   {
    "id": "30cf0acd44fe",
@@ -139,13 +137,13 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Level up faster with double experience gain across all activities and content."
+   "description": "Holiday double experience weekend for accelerated leveling and progression."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-01-26"
+  "ends": "2027-02-28"
  },
  "sources": [
   {
