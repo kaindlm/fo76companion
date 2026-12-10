@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-09T06:31:49.865078+00:00",
+ "updated": "2026-12-10T07:01:34.366060+00:00",
  "daily": {
-  "period_start": "2026-12-08T12:00:00-05:00",
-  "resets_at": "2026-12-09T12:00:00-05:00",
+  "period_start": "2026-12-09T12:00:00-05:00",
+  "resets_at": "2026-12-10T12:00:00-05:00",
   "items": [
    {
-    "id": "73208265780e",
-    "title": "Harvest a Firecap",
-    "detail": "Dense cluster near Slocum's Joe heading north toward Gorge Junkyard",
-    "score": 5
+    "id": "761442406cf5",
+    "title": "Collect Brain Fungus",
+    "detail": "Fast travel to Whitespring Service Entrance for several patches.",
+    "score": 250
    },
    {
-    "id": "cd0115466e05",
-    "title": "Scrap junk to produce Adhesive",
-    "detail": "Craft Bulk Adhesive at a Tinker's Workbench and scrap it",
-    "score": 5
+    "id": "9905aab5993f",
+    "title": "Collect Soap",
+    "detail": "Find soap and toilet paper at Whitespring Resort exterior or in showers.",
+    "score": 250
    },
    {
-    "id": "f9dd6c518401",
-    "title": "Collect a block of Vegetarian Ham",
-    "detail": "Lake Reynolds picnic table or South Mountain Lookout",
-    "score": null
+    "id": "35df5959b4a1",
+    "title": "Cook Brain Fungus Soup",
+    "detail": "Collect Brain Fungus and cook at a Cooking Station with Boiled Water and Wood.",
+    "score": 250
    },
    {
-    "id": "ed8a7fb9af7d",
-    "title": "Eat a Vegetable",
-    "detail": "Harvest and eat raw vegetables like Tato, Corn, or Razorgrain",
-    "score": null
+    "id": "3f42864f4094",
+    "title": "Destroy a Robot",
+    "detail": "Fast travel to RobCo Research Center for dependable Robot spawns.",
+    "score": 250
    },
    {
-    "id": "2a6d2e3621cf",
-    "title": "Eat a block of Vegetarian Ham",
-    "detail": "Lake Reynolds picnic table or South Mountain Lookout",
-    "score": null
+    "id": "e78a8515fb99",
+    "title": "Eat a Plant-based Meal",
+    "detail": "Cook Corn Soup at a Cooking Station and eat it.",
+    "score": 250
    },
    {
-    "id": "baa81ce6120d",
-    "title": "Kill a Brahmin",
-    "detail": "Flatwoods has the densest cluster near the church",
-    "score": null
+    "id": "61f63b7a8e0c",
+    "title": "Hack a Terminal",
+    "detail": "Fast travel to Watoga Transit Hub for a level 2 terminal.",
+    "score": 250
    },
    {
-    "id": "209d488065c9",
-    "title": "Kill a Mole Miner",
-    "detail": "Blackwater Mine has up to 25 Mole Miners spawning inside and around",
-    "score": 10
+    "id": "e892f417f245",
+    "title": "Harvest a Wild Plant or Fungi",
+    "detail": "Harvest from wild locations or plant vegetables at your C.A.M.P.",
+    "score": 250
    },
    {
-    "id": "a802b66afb76",
-    "title": "Plant a Crop in a Workshop or C.A.M.P.",
-    "detail": "Plant Corn or other crops at your base",
-    "score": null
+    "id": "1f5c9ca0ddc8",
+    "title": "Kill a Human Enemy",
+    "detail": "Fast travel to Point Pleasant for up to 34 Cultists.",
+    "score": 250
    }
   ]
  },
@@ -61,62 +61,62 @@
    {
     "id": "d88ab1278dcb",
     "title": "Collect Ballistic Ammo",
-    "detail": "Pull from stash or loot from enemies using ballistic weapons",
-    "score": null
+    "detail": "Pull from stash, craft with Ammosmith perk, or loot from enemies.",
+    "score": 250
    },
    {
     "id": "7dfd1d565637",
     "title": "Collect a Beer Bottle",
-    "detail": "Highway Town Bounty Board or Last Resort has up to 34 empty bottles",
-    "score": null
+    "detail": "Fast travel to Highway Town or Inside the Last Resort for empty bottles.",
+    "score": 250
    },
    {
     "id": "dc489b56408f",
     "title": "Complete a Daily Operation!",
-    "detail": "Easier with a team; Daily Ops rotates enemy factions and mutations daily",
-    "score": null
+    "detail": "Join or start a Daily Ops public team and complete the instance.",
+    "score": 250
    },
    {
     "id": "56b91ede7524",
     "title": "Craft any Chems",
-    "detail": "Stimpak Diluted is fastest, requiring one Stimpak and two Purified Water",
-    "score": null
+    "detail": "Craft at a Chemistry Station; Stimpak Diluted is quickest.",
+    "score": 250
    },
    {
     "id": "6e8c670af3b5",
     "title": "Destroy a Robot",
-    "detail": "RobCo Research Center has dependable robot spawns",
-    "score": null
+    "detail": "Fast travel to RobCo Research Center for dependable Robot spawns.",
+    "score": 250
    },
    {
     "id": "7765a808ee3b",
     "title": "Kill a Mole Miner",
-    "detail": "Blackwater Mine has up to 25 Mole Miners spawning inside and around",
-    "score": 30
+    "detail": "Fast travel to Blackwater Mine with up to 25 Mole Miners.",
+    "score": 250
    },
    {
     "id": "fc9dfad92fe5",
     "title": "Scrap a Pipe Gun",
-    "detail": "Craft a low level Pipe Gun at a Weapons Workbench and scrap it",
-    "score": null
+    "detail": "Craft a low level Pipe Gun at a Weapons Workbench and scrap it.",
+    "score": 250
    },
    {
     "id": "72f475e1f918",
     "title": "Scrap junk to produce Aluminum",
-    "detail": "Craft Bulk Aluminum at a Tinker's Workbench and scrap it",
-    "score": null
+    "detail": "Craft Bulk Aluminum and scrap it at a Tinker's Workbench.",
+    "score": 250
    },
    {
     "id": "0ff3e0b46a79",
     "title": "Scrap junk to produce Steel",
-    "detail": "Craft Bulk Steel at a Tinker's Workbench and scrap it",
-    "score": 30
+    "detail": "Craft Bulk Steel at a Tinker's Workbench and scrap it.",
+    "score": 250
    },
    {
     "id": "8b197c29d4a7",
     "title": "Complete a Gold Star Daily Challenge!",
-    "detail": "Earn the daily Gold Star on three separate days during the week",
-    "score": null
+    "detail": "Finish any six of that day's daily challenges on three separate days.",
+    "score": 1500
    }
   ]
  },
@@ -127,7 +127,7 @@
    "type": "other",
    "starts": "2026-12-10",
    "ends": "2026-12-14",
-   "description": "Legendary crafting vendor Murmrgh offers a rotating selection of special legendary items."
+   "description": "Murmrgh offers a special selection of purveyor items for purchase."
   },
   {
    "id": "eab26cc5304a",
@@ -143,15 +143,15 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Earn double SCORE progress, increased caps rewards, and double mutation chance from Daily Operations."
+   "description": "Weekend with doubled SCORE rewards, increased caps, and double mutation chances."
   },
   {
-   "id": "c3e833930e8d",
-   "name": "Minerva's Big Sale",
+   "id": "f4366d388c9b",
+   "name": "Minerva's Big Sale (List 12)",
    "type": "other",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Minerva offers a large inventory of rare plans and items for Fallout 1st members."
+   "description": "Minerva offers a rotating selection of rare plans and items at discounted prices."
   },
   {
    "id": "30cf0acd44fe",
@@ -159,7 +159,7 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Earn double experience points from all activities across Appalachia."
+   "description": "Weekend with doubled experience points for all activities."
   }
  ],
  "season": {
