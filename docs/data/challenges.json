@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:34.366060+00:00",
+ "updated": "2026-12-10T10:14:42.880780+00:00",
  "daily": {
   "period_start": "2026-12-09T12:00:00-05:00",
   "resets_at": "2026-12-10T12:00:00-05:00",
@@ -7,50 +7,50 @@
    {
     "id": "761442406cf5",
     "title": "Collect Brain Fungus",
-    "detail": "Fast travel to Whitespring Service Entrance for several patches.",
-    "score": 250
+    "detail": "Fast travel to The Whitespring Service Entrance for several patches.",
+    "score": null
    },
    {
     "id": "9905aab5993f",
     "title": "Collect Soap",
-    "detail": "Find soap and toilet paper at Whitespring Resort exterior or in showers.",
-    "score": 250
+    "detail": "Fast travel to The Whitespring Resort Exterior, go behind the main building to the red brick building.",
+    "score": null
    },
    {
     "id": "35df5959b4a1",
     "title": "Cook Brain Fungus Soup",
-    "detail": "Collect Brain Fungus and cook at a Cooking Station with Boiled Water and Wood.",
-    "score": 250
+    "detail": "Requires 1 Boiled Water, 1 Brain Fungus, and 1 Wood at a Cooking Station.",
+    "score": null
    },
    {
     "id": "3f42864f4094",
     "title": "Destroy a Robot",
     "detail": "Fast travel to RobCo Research Center for dependable Robot spawns.",
-    "score": 250
+    "score": null
    },
    {
     "id": "e78a8515fb99",
     "title": "Eat a Plant-based Meal",
-    "detail": "Cook Corn Soup at a Cooking Station and eat it.",
-    "score": 250
+    "detail": "Cook Corn Soup at a Cooking Station, then eat it.",
+    "score": null
    },
    {
     "id": "61f63b7a8e0c",
     "title": "Hack a Terminal",
     "detail": "Fast travel to Watoga Transit Hub for a level 2 terminal.",
-    "score": 250
+    "score": null
    },
    {
     "id": "e892f417f245",
     "title": "Harvest a Wild Plant or Fungi",
-    "detail": "Harvest from wild locations or plant vegetables at your C.A.M.P.",
-    "score": 250
+    "detail": "Harvest from the wild or from farms such as Silva Homestead.",
+    "score": null
    },
    {
     "id": "1f5c9ca0ddc8",
     "title": "Kill a Human Enemy",
     "detail": "Fast travel to Point Pleasant for up to 34 Cultists.",
-    "score": 250
+    "score": null
    }
   ]
  },
@@ -62,61 +62,55 @@
     "id": "d88ab1278dcb",
     "title": "Collect Ballistic Ammo",
     "detail": "Pull from stash, craft with Ammosmith perk, or loot from enemies.",
-    "score": 250
+    "score": null
    },
    {
     "id": "7dfd1d565637",
     "title": "Collect a Beer Bottle",
-    "detail": "Fast travel to Highway Town or Inside the Last Resort for empty bottles.",
-    "score": 250
+    "detail": "Fast travel to Highway Town Bounty Board or inside The Last Resort.",
+    "score": null
    },
    {
     "id": "dc489b56408f",
     "title": "Complete a Daily Operation!",
-    "detail": "Join or start a Daily Ops public team and complete the instance.",
-    "score": 250
+    "detail": "Easier with a team; join or start a Daily Ops public team.",
+    "score": null
    },
    {
     "id": "56b91ede7524",
     "title": "Craft any Chems",
     "detail": "Craft at a Chemistry Station; Stimpak Diluted is quickest.",
-    "score": 250
+    "score": null
    },
    {
     "id": "6e8c670af3b5",
     "title": "Destroy a Robot",
-    "detail": "Fast travel to RobCo Research Center for dependable Robot spawns.",
-    "score": 250
+    "detail": "Fast travel to RobCo Research Center for dependable spawns.",
+    "score": null
    },
    {
     "id": "7765a808ee3b",
     "title": "Kill a Mole Miner",
-    "detail": "Fast travel to Blackwater Mine with up to 25 Mole Miners.",
-    "score": 250
+    "detail": "Fast travel to Blackwater Mine for up to 25 Mole Miners.",
+    "score": null
    },
    {
     "id": "fc9dfad92fe5",
     "title": "Scrap a Pipe Gun",
     "detail": "Craft a low level Pipe Gun at a Weapons Workbench and scrap it.",
-    "score": 250
+    "score": null
    },
    {
     "id": "72f475e1f918",
     "title": "Scrap junk to produce Aluminum",
-    "detail": "Craft Bulk Aluminum and scrap it at a Tinker's Workbench.",
-    "score": 250
+    "detail": "Craft Bulk Aluminum (10 Aluminum + 2 Plastic) and scrap it.",
+    "score": null
    },
    {
     "id": "0ff3e0b46a79",
     "title": "Scrap junk to produce Steel",
     "detail": "Craft Bulk Steel at a Tinker's Workbench and scrap it.",
-    "score": 250
-   },
-   {
-    "id": "8b197c29d4a7",
-    "title": "Complete a Gold Star Daily Challenge!",
-    "detail": "Finish any six of that day's daily challenges on three separate days.",
-    "score": 1500
+    "score": null
    }
   ]
  },
@@ -127,7 +121,7 @@
    "type": "other",
    "starts": "2026-12-10",
    "ends": "2026-12-14",
-   "description": "Murmrgh offers a special selection of purveyor items for purchase."
+   "description": "Murmrgh offers a selection of discounted legendary weapon and armor plans."
   },
   {
    "id": "eab26cc5304a",
@@ -135,7 +129,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Limited-time event featuring spooky scorched enemies and holiday-themed rewards."
+   "description": "Fight holiday-themed Scorched enemies and collect festive rewards and waterlogged gifts."
   },
   {
    "id": "b5bbdebd6470",
@@ -143,7 +137,7 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Weekend with doubled SCORE rewards, increased caps, and double mutation chances."
+   "description": "Earn double Scoreboard progress, caps rewards, and encounter double mutations in Daily Ops."
   },
   {
    "id": "f4366d388c9b",
@@ -151,7 +145,15 @@
    "type": "other",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Minerva offers a rotating selection of rare plans and items at discounted prices."
+   "description": "Minerva offers discounted plans and equipment including armor and weapon modifications."
+  },
+  {
+   "id": "2efee37c57d7",
+   "name": "Winter Seasonal Fish Arrive",
+   "type": "seasonal",
+   "starts": "2026-12-22",
+   "ends": "2026-12-22",
+   "description": "Special winter-themed fish become available for a limited time."
   },
   {
    "id": "30cf0acd44fe",
@@ -159,13 +161,61 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Weekend with doubled experience points for all activities."
+   "description": "Earn experience points at twice the normal rate across all activities."
+  },
+  {
+   "id": "b2e764137e8f",
+   "name": "Gold Rush and Double Mutations",
+   "type": "weekend",
+   "starts": "2026-12-31",
+   "ends": "2027-01-04",
+   "description": "Earn caps at double rates and encounter mutated enemies in Daily Operations."
+  },
+  {
+   "id": "4bc456d99285",
+   "name": "Mutated Public Events",
+   "type": "weekend",
+   "starts": "2027-01-05",
+   "ends": "2027-01-12",
+   "description": "Public events feature mutated creatures and special mutated rewards in party packages."
+  },
+  {
+   "id": "31e45a5a45e1",
+   "name": "Treasure Hunter",
+   "type": "weekend",
+   "starts": "2027-01-14",
+   "ends": "2027-01-18",
+   "description": "Hunt for treasure and collect rare rewards from Treasure Hunter mole miners."
+  },
+  {
+   "id": "16abd41cbf28",
+   "name": "Mothman Equinox",
+   "type": "seasonal",
+   "starts": "2027-01-26",
+   "ends": "2027-02-09",
+   "description": "Face Mothman and compete for unique seasonal rewards during this equinox event."
+  },
+  {
+   "id": "9b136ef138b9",
+   "name": "Seasonal Fish Run",
+   "type": "seasonal",
+   "starts": "2027-01-28",
+   "ends": "2027-02-01",
+   "description": "Catch seasonal fish, encounter a new local Legend, and unlock fishing-related recipes and challenges."
+  },
+  {
+   "id": "e4d487179826",
+   "name": "Fasnacht",
+   "type": "seasonal",
+   "starts": "2027-02-16",
+   "ends": "2027-03-02",
+   "description": "Participate in the Fasnacht celebration and collect glowing masks and festive rewards."
   }
  ],
  "season": {
   "name": "You Are S.P.E.C.I.A.L.",
   "number": 27,
-  "ends": "2027-02-01"
+  "ends": "2027-03-02"
  },
  "sources": [
   {
