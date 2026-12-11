@@ -1,55 +1,55 @@
 {
- "updated": "2026-12-10T10:14:42.880780+00:00",
+ "updated": "2026-12-11T08:36:08.349069+00:00",
  "daily": {
-  "period_start": "2026-12-09T12:00:00-05:00",
-  "resets_at": "2026-12-10T12:00:00-05:00",
+  "period_start": "2026-12-10T12:00:00-05:00",
+  "resets_at": "2026-12-11T12:00:00-05:00",
   "items": [
    {
-    "id": "761442406cf5",
-    "title": "Collect Brain Fungus",
-    "detail": "Fast travel to The Whitespring Service Entrance for several patches.",
+    "id": "62c28067bc5c",
+    "title": "Collect Purified Water",
+    "detail": "Collect from C.A.M.P. water purifier or check chem boxes",
     "score": null
    },
    {
-    "id": "9905aab5993f",
-    "title": "Collect Soap",
-    "detail": "Fast travel to The Whitespring Resort Exterior, go behind the main building to the red brick building.",
+    "id": "9ea8e763be01",
+    "title": "Collect a Toy",
+    "detail": "Fast travel to Wavy Willard's Water Park for toy spawns",
     "score": null
    },
    {
-    "id": "35df5959b4a1",
-    "title": "Cook Brain Fungus Soup",
-    "detail": "Requires 1 Boiled Water, 1 Brain Fungus, and 1 Wood at a Cooking Station.",
+    "id": "d05bf32d361c",
+    "title": "Complete an Event or Activity",
+    "detail": "Public events spawn server-wide every 20 minutes",
     "score": null
    },
    {
-    "id": "3f42864f4094",
-    "title": "Destroy a Robot",
-    "detail": "Fast travel to RobCo Research Center for dependable Robot spawns.",
+    "id": "1b1bde9b7dae",
+    "title": "Cook Poached Angler",
+    "detail": "Loot Angler Meat from Gnarled Shallows and cook at any cooking station",
     "score": null
    },
    {
-    "id": "e78a8515fb99",
-    "title": "Eat a Plant-based Meal",
-    "detail": "Cook Corn Soup at a Cooking Station, then eat it.",
+    "id": "919bd85f758c",
+    "title": "Eat a tin of Cram",
+    "detail": "Find in Summersville diner kitchen or west of Mosstown",
     "score": null
    },
    {
-    "id": "61f63b7a8e0c",
-    "title": "Hack a Terminal",
-    "detail": "Fast travel to Watoga Transit Hub for a level 2 terminal.",
+    "id": "570e7f250348",
+    "title": "Kill a Feral Ghoul",
+    "detail": "Whitespring Golf Club is a reliable spawn location",
     "score": null
    },
    {
-    "id": "e892f417f245",
-    "title": "Harvest a Wild Plant or Fungi",
-    "detail": "Harvest from the wild or from farms such as Silva Homestead.",
+    "id": "0a39481e7a15",
+    "title": "Kill an Angler",
+    "detail": "Gnarled Shallows has up to three Angler spawns; use ballistic weapons",
     "score": null
    },
    {
-    "id": "1f5c9ca0ddc8",
-    "title": "Kill a Human Enemy",
-    "detail": "Fast travel to Point Pleasant for up to 34 Cultists.",
+    "id": "90aef2fe1a40",
+    "title": "Pick a Lock",
+    "detail": "Orange locked tool case in West Tek Research Center first room",
     "score": null
    }
   ]
@@ -61,55 +61,61 @@
    {
     "id": "d88ab1278dcb",
     "title": "Collect Ballistic Ammo",
-    "detail": "Pull from stash, craft with Ammosmith perk, or loot from enemies.",
+    "detail": "Forward Station Tango is reliable or craft with Ammosmith perk",
     "score": null
    },
    {
     "id": "7dfd1d565637",
     "title": "Collect a Beer Bottle",
-    "detail": "Fast travel to Highway Town Bounty Board or inside The Last Resort.",
+    "detail": "Highway Town Bounty Board entrance has up to 34 bottles; also at Last Resort",
     "score": null
    },
    {
     "id": "dc489b56408f",
     "title": "Complete a Daily Operation!",
-    "detail": "Easier with a team; join or start a Daily Ops public team.",
+    "detail": "Easier with a team; Daily Ops rotate enemy factions and mutations daily",
     "score": null
    },
    {
     "id": "56b91ede7524",
     "title": "Craft any Chems",
-    "detail": "Craft at a Chemistry Station; Stimpak Diluted is quickest.",
+    "detail": "Stimpak Diluted is quickest: one Stimpak plus two Purified Water",
     "score": null
    },
    {
     "id": "6e8c670af3b5",
     "title": "Destroy a Robot",
-    "detail": "Fast travel to RobCo Research Center for dependable spawns.",
+    "detail": "RobCo Research Center has dependable robot spawns; use energy weapons",
     "score": null
    },
    {
     "id": "7765a808ee3b",
     "title": "Kill a Mole Miner",
-    "detail": "Fast travel to Blackwater Mine for up to 25 Mole Miners.",
+    "detail": "Blackwater Mine spawns up to 25 miners; also at Welch or Monongah",
     "score": null
    },
    {
     "id": "fc9dfad92fe5",
     "title": "Scrap a Pipe Gun",
-    "detail": "Craft a low level Pipe Gun at a Weapons Workbench and scrap it.",
+    "detail": "Craft a low-level Pipe Gun at Weapons Workbench and scrap it",
     "score": null
    },
    {
     "id": "72f475e1f918",
     "title": "Scrap junk to produce Aluminum",
-    "detail": "Craft Bulk Aluminum (10 Aluminum + 2 Plastic) and scrap it.",
+    "detail": "Craft Bulk Aluminum (10 Aluminum + 2 Plastic) and scrap it",
     "score": null
    },
    {
     "id": "0ff3e0b46a79",
     "title": "Scrap junk to produce Steel",
-    "detail": "Craft Bulk Steel at a Tinker's Workbench and scrap it.",
+    "detail": "Craft Bulk Steel at Tinker's Workbench and scrap it quickly",
+    "score": null
+   },
+   {
+    "id": "8b197c29d4a7",
+    "title": "Complete a Gold Star Daily Challenge!",
+    "detail": "Earn gold star on three separate days by finishing six daily challenges each day",
     "score": null
    }
   ]
@@ -121,7 +127,7 @@
    "type": "other",
    "starts": "2026-12-10",
    "ends": "2026-12-14",
-   "description": "Murmrgh offers a selection of discounted legendary weapon and armor plans."
+   "description": "Scrip legendary exchange event featuring rotating vendor inventory."
   },
   {
    "id": "eab26cc5304a",
@@ -129,7 +135,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Fight holiday-themed Scorched enemies and collect festive rewards and waterlogged gifts."
+   "description": "Limited-time event with holiday-themed Scorched enemies and festive rewards."
   },
   {
    "id": "b5bbdebd6470",
@@ -137,15 +143,15 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Earn double Scoreboard progress, caps rewards, and encounter double mutations in Daily Ops."
+   "description": "Bonus SCORE gains, increased caps rewards, and double mutation chance in Daily Ops."
   },
   {
-   "id": "f4366d388c9b",
-   "name": "Minerva's Big Sale (List 12)",
+   "id": "c3e833930e8d",
+   "name": "Minerva's Big Sale",
    "type": "other",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Minerva offers discounted plans and equipment including armor and weapon modifications."
+   "description": "Rotating rare plans and items available for gold purchase."
   },
   {
    "id": "2efee37c57d7",
@@ -153,7 +159,7 @@
    "type": "seasonal",
    "starts": "2026-12-22",
    "ends": "2026-12-22",
-   "description": "Special winter-themed fish become available for a limited time."
+   "description": "Winter-specific fish become available for fishing activities."
   },
   {
    "id": "30cf0acd44fe",
@@ -161,7 +167,7 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Earn experience points at twice the normal rate across all activities."
+   "description": "Double experience gains for all activities and quest completions."
   },
   {
    "id": "b2e764137e8f",
@@ -169,23 +175,23 @@
    "type": "weekend",
    "starts": "2026-12-31",
    "ends": "2027-01-04",
-   "description": "Earn caps at double rates and encounter mutated enemies in Daily Operations."
+   "description": "Bonus caps rewards and increased mutation chances during Daily Ops."
   },
   {
    "id": "4bc456d99285",
    "name": "Mutated Public Events",
-   "type": "weekend",
+   "type": "other",
    "starts": "2027-01-05",
    "ends": "2027-01-12",
-   "description": "Public events feature mutated creatures and special mutated rewards in party packages."
+   "description": "Public events spawn with mutations and special mutated event packages."
   },
   {
    "id": "31e45a5a45e1",
    "name": "Treasure Hunter",
-   "type": "weekend",
+   "type": "other",
    "starts": "2027-01-14",
    "ends": "2027-01-18",
-   "description": "Hunt for treasure and collect rare rewards from Treasure Hunter mole miners."
+   "description": "Limited-time event with Treasure Hunter enemies dropping rare collectible rewards."
   },
   {
    "id": "16abd41cbf28",
@@ -193,7 +199,7 @@
    "type": "seasonal",
    "starts": "2027-01-26",
    "ends": "2027-02-09",
-   "description": "Face Mothman and compete for unique seasonal rewards during this equinox event."
+   "description": "Mothman-themed event with high priest variants and exclusive rewards."
   },
   {
    "id": "9b136ef138b9",
@@ -201,15 +207,7 @@
    "type": "seasonal",
    "starts": "2027-01-28",
    "ends": "2027-02-01",
-   "description": "Catch seasonal fish, encounter a new local Legend, and unlock fishing-related recipes and challenges."
-  },
-  {
-   "id": "e4d487179826",
-   "name": "Fasnacht",
-   "type": "seasonal",
-   "starts": "2027-02-16",
-   "ends": "2027-03-02",
-   "description": "Participate in the Fasnacht celebration and collect glowing masks and festive rewards."
+   "description": "Special fishing event with new seasonal fish, recipes, and challenges."
   }
  ],
  "season": {
