@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:36:08.349069+00:00",
+ "updated": "2026-12-11T11:27:16.059812+00:00",
  "daily": {
   "period_start": "2026-12-10T12:00:00-05:00",
   "resets_at": "2026-12-11T12:00:00-05:00",
@@ -7,13 +7,13 @@
    {
     "id": "62c28067bc5c",
     "title": "Collect Purified Water",
-    "detail": "Collect from C.A.M.P. water purifier or check chem boxes",
+    "detail": "Collect from water purifiers at your C.A.M.P. or check chem boxes",
     "score": null
    },
    {
     "id": "9ea8e763be01",
     "title": "Collect a Toy",
-    "detail": "Fast travel to Wavy Willard's Water Park for toy spawns",
+    "detail": "Fast travel to Wavy Willard's Water Park for toy cars, trucks, and aliens",
     "score": null
    },
    {
@@ -25,31 +25,31 @@
    {
     "id": "1b1bde9b7dae",
     "title": "Cook Poached Angler",
-    "detail": "Loot Angler Meat from Gnarled Shallows and cook at any cooking station",
+    "detail": "Kill Anglers at Gnarled Shallows and cook the meat with wood",
     "score": null
    },
    {
     "id": "919bd85f758c",
     "title": "Eat a tin of Cram",
-    "detail": "Find in Summersville diner kitchen or west of Mosstown",
+    "detail": "Find Cram in Summersville diner or near Mosstown, then eat it",
     "score": null
    },
    {
     "id": "570e7f250348",
     "title": "Kill a Feral Ghoul",
-    "detail": "Whitespring Golf Club is a reliable spawn location",
+    "detail": "Fast travel to The Whitespring Golf Club for reliable spawns",
     "score": null
    },
    {
     "id": "0a39481e7a15",
     "title": "Kill an Angler",
-    "detail": "Gnarled Shallows has up to three Angler spawns; use ballistic weapons",
+    "detail": "Head to Gnarled Shallows where up to three Anglers can spawn",
     "score": null
    },
    {
     "id": "90aef2fe1a40",
     "title": "Pick a Lock",
-    "detail": "Orange locked tool case in West Tek Research Center first room",
+    "detail": "Find an orange locked tool case at West Tek Research Center",
     "score": null
    }
   ]
@@ -61,61 +61,61 @@
    {
     "id": "d88ab1278dcb",
     "title": "Collect Ballistic Ammo",
-    "detail": "Forward Station Tango is reliable or craft with Ammosmith perk",
+    "detail": "Pull from stash, craft at Tinker's Workbench, or loot from enemies",
     "score": null
    },
    {
     "id": "7dfd1d565637",
     "title": "Collect a Beer Bottle",
-    "detail": "Highway Town Bounty Board entrance has up to 34 bottles; also at Last Resort",
+    "detail": "Fast travel to Highway Town bounty board or The Last Resort for empty bottles",
     "score": null
    },
    {
     "id": "dc489b56408f",
     "title": "Complete a Daily Operation!",
-    "detail": "Easier with a team; Daily Ops rotate enemy factions and mutations daily",
+    "detail": "Join or start a Daily Ops public team for easier completion",
     "score": null
    },
    {
     "id": "56b91ede7524",
     "title": "Craft any Chems",
-    "detail": "Stimpak Diluted is quickest: one Stimpak plus two Purified Water",
+    "detail": "Use Chemistry Station; Stimpak Diluted is fastest with minimal ingredients",
     "score": null
    },
    {
     "id": "6e8c670af3b5",
     "title": "Destroy a Robot",
-    "detail": "RobCo Research Center has dependable robot spawns; use energy weapons",
+    "detail": "Fast travel to RobCo Research Center for dependable robot spawns",
     "score": null
    },
    {
     "id": "7765a808ee3b",
     "title": "Kill a Mole Miner",
-    "detail": "Blackwater Mine spawns up to 25 miners; also at Welch or Monongah",
+    "detail": "Fast travel to Blackwater Mine where up to 25 Mole Miners spawn",
     "score": null
    },
    {
     "id": "fc9dfad92fe5",
     "title": "Scrap a Pipe Gun",
-    "detail": "Craft a low-level Pipe Gun at Weapons Workbench and scrap it",
+    "detail": "Craft a low level Pipe Gun at any Weapons Workbench and scrap it",
     "score": null
    },
    {
     "id": "72f475e1f918",
     "title": "Scrap junk to produce Aluminum",
-    "detail": "Craft Bulk Aluminum (10 Aluminum + 2 Plastic) and scrap it",
+    "detail": "Craft Bulk Aluminum at Tinker's Workbench and scrap it",
     "score": null
    },
    {
     "id": "0ff3e0b46a79",
     "title": "Scrap junk to produce Steel",
-    "detail": "Craft Bulk Steel at Tinker's Workbench and scrap it quickly",
+    "detail": "Craft Bulk Steel at Tinker's Workbench and scrap it",
     "score": null
    },
    {
     "id": "8b197c29d4a7",
     "title": "Complete a Gold Star Daily Challenge!",
-    "detail": "Earn gold star on three separate days by finishing six daily challenges each day",
+    "detail": "Earn gold star on three separate days by completing any six daily challenges each day",
     "score": null
    }
   ]
@@ -127,7 +127,7 @@
    "type": "other",
    "starts": "2026-12-10",
    "ends": "2026-12-14",
-   "description": "Scrip legendary exchange event featuring rotating vendor inventory."
+   "description": "Murmrgh offers special crafting materials and rewards at reduced scrip costs."
   },
   {
    "id": "eab26cc5304a",
@@ -135,7 +135,7 @@
    "type": "seasonal",
    "starts": "2026-12-15",
    "ends": "2026-12-29",
-   "description": "Limited-time event with holiday-themed Scorched enemies and festive rewards."
+   "description": "Fight holiday-themed Scorched enemies and collect festive rewards and gifts."
   },
   {
    "id": "b5bbdebd6470",
@@ -143,15 +143,15 @@
    "type": "weekend",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Bonus SCORE gains, increased caps rewards, and double mutation chance in Daily Ops."
+   "description": "Earn double SCORE, caps, and encounter mutated creatures more frequently."
   },
   {
-   "id": "c3e833930e8d",
-   "name": "Minerva's Big Sale",
+   "id": "f4366d388c9b",
+   "name": "Minerva's Big Sale (List 12)",
    "type": "other",
    "starts": "2026-12-17",
    "ends": "2026-12-21",
-   "description": "Rotating rare plans and items available for gold purchase."
+   "description": "Minerva offers a rotating list of rare plans and armor modifications at discount prices."
   },
   {
    "id": "2efee37c57d7",
@@ -159,7 +159,7 @@
    "type": "seasonal",
    "starts": "2026-12-22",
    "ends": "2026-12-22",
-   "description": "Winter-specific fish become available for fishing activities."
+   "description": "Special winter fish species become available for catching and cooking."
   },
   {
    "id": "30cf0acd44fe",
@@ -167,7 +167,7 @@
    "type": "weekend",
    "starts": "2026-12-24",
    "ends": "2026-12-28",
-   "description": "Double experience gains for all activities and quest completions."
+   "description": "Earn double experience points from all activities and combat."
   },
   {
    "id": "b2e764137e8f",
@@ -175,7 +175,7 @@
    "type": "weekend",
    "starts": "2026-12-31",
    "ends": "2027-01-04",
-   "description": "Bonus caps rewards and increased mutation chances during Daily Ops."
+   "description": "Earn bonus gold and encounter mutated creatures with increased frequency."
   },
   {
    "id": "4bc456d99285",
@@ -183,7 +183,7 @@
    "type": "other",
    "starts": "2027-01-05",
    "ends": "2027-01-12",
-   "description": "Public events spawn with mutations and special mutated event packages."
+   "description": "Public events feature mutated enemies with special rewards from mutated packages."
   },
   {
    "id": "31e45a5a45e1",
@@ -191,7 +191,7 @@
    "type": "other",
    "starts": "2027-01-14",
    "ends": "2027-01-18",
-   "description": "Limited-time event with Treasure Hunter enemies dropping rare collectible rewards."
+   "description": "Hunt treasure and collect rare rewards from special treasure hunter enemies."
   },
   {
    "id": "16abd41cbf28",
@@ -199,7 +199,7 @@
    "type": "seasonal",
    "starts": "2027-01-26",
    "ends": "2027-02-09",
-   "description": "Mothman-themed event with high priest variants and exclusive rewards."
+   "description": "Witness the Mothman event with special cosmetic and loot rewards available."
   },
   {
    "id": "9b136ef138b9",
@@ -207,7 +207,7 @@
    "type": "seasonal",
    "starts": "2027-01-28",
    "ends": "2027-02-01",
-   "description": "Special fishing event with new seasonal fish, recipes, and challenges."
+   "description": "Seasonal fish species are available with new recipes and fishing challenges."
   }
  ],
  "season": {
