@@ -1,58 +1,9 @@
 {
- "updated": "2026-12-11T11:27:16.059812+00:00",
+ "updated": "2026-12-12T08:53:02.596309+00:00",
  "daily": {
-  "period_start": "2026-12-10T12:00:00-05:00",
-  "resets_at": "2026-12-11T12:00:00-05:00",
-  "items": [
-   {
-    "id": "62c28067bc5c",
-    "title": "Collect Purified Water",
-    "detail": "Collect from water purifiers at your C.A.M.P. or check chem boxes",
-    "score": null
-   },
-   {
-    "id": "9ea8e763be01",
-    "title": "Collect a Toy",
-    "detail": "Fast travel to Wavy Willard's Water Park for toy cars, trucks, and aliens",
-    "score": null
-   },
-   {
-    "id": "d05bf32d361c",
-    "title": "Complete an Event or Activity",
-    "detail": "Public events spawn server-wide every 20 minutes",
-    "score": null
-   },
-   {
-    "id": "1b1bde9b7dae",
-    "title": "Cook Poached Angler",
-    "detail": "Kill Anglers at Gnarled Shallows and cook the meat with wood",
-    "score": null
-   },
-   {
-    "id": "919bd85f758c",
-    "title": "Eat a tin of Cram",
-    "detail": "Find Cram in Summersville diner or near Mosstown, then eat it",
-    "score": null
-   },
-   {
-    "id": "570e7f250348",
-    "title": "Kill a Feral Ghoul",
-    "detail": "Fast travel to The Whitespring Golf Club for reliable spawns",
-    "score": null
-   },
-   {
-    "id": "0a39481e7a15",
-    "title": "Kill an Angler",
-    "detail": "Head to Gnarled Shallows where up to three Anglers can spawn",
-    "score": null
-   },
-   {
-    "id": "90aef2fe1a40",
-    "title": "Pick a Lock",
-    "detail": "Find an orange locked tool case at West Tek Research Center",
-    "score": null
-   }
-  ]
+  "period_start": "2026-12-11T12:00:00-05:00",
+  "resets_at": "2026-12-12T12:00:00-05:00",
+  "items": []
  },
  "weekly": {
   "period_start": "2026-12-08T12:00:00-05:00",
@@ -238,5 +189,8 @@
    "ok": true
   }
  ],
- "notes": []
+ "notes": [
+  "No source had this week's weeklies; showing the last list found.",
+  "Today's dailies weren't found yet. Sources usually update within an hour or two of the noon Eastern reset."
+ ]
 }
