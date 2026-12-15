@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T09:54:16.219175+00:00",
+ "updated": "2026-12-15T13:22:41.558413+00:00",
  "daily": {
-  "period_start": "2026-12-13T12:00:00-05:00",
-  "resets_at": "2026-12-14T12:00:00-05:00",
+  "period_start": "2026-12-14T12:00:00-05:00",
+  "resets_at": "2026-12-15T12:00:00-05:00",
   "items": []
  },
  "weekly": {
@@ -72,14 +72,6 @@
   ]
  },
  "events": [
-  {
-   "id": "341d88aae308",
-   "name": "Murmrgh's Special Pick",
-   "type": "other",
-   "starts": "2026-12-10",
-   "ends": "2026-12-14",
-   "description": "Murmrgh offers special crafting materials and rewards at reduced scrip costs."
-  },
   {
    "id": "eab26cc5304a",
    "name": "Holiday Scorched",
@@ -190,7 +182,6 @@
   }
  ],
  "notes": [
-  "No source had today's dailies; showing the last list found.",
   "No source had this week's weeklies; showing the last list found.",
   "Today's dailies weren't found yet. Sources usually update within an hour or two of the noon Eastern reset."
  ]
