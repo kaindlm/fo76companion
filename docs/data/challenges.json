@@ -1,75 +1,14 @@
 {
- "updated": "2026-12-15T15:57:09.766242+00:00",
+ "updated": "2026-12-16T08:06:38.333350+00:00",
  "daily": {
-  "period_start": "2026-12-14T12:00:00-05:00",
-  "resets_at": "2026-12-15T12:00:00-05:00",
+  "period_start": "2026-12-15T12:00:00-05:00",
+  "resets_at": "2026-12-16T12:00:00-05:00",
   "items": []
  },
  "weekly": {
-  "period_start": "2026-12-08T12:00:00-05:00",
-  "resets_at": "2026-12-15T12:00:00-05:00",
-  "items": [
-   {
-    "id": "d88ab1278dcb",
-    "title": "Collect Ballistic Ammo",
-    "detail": "Pull from stash, craft at Tinker's Workbench, or loot from enemies",
-    "score": null
-   },
-   {
-    "id": "7dfd1d565637",
-    "title": "Collect a Beer Bottle",
-    "detail": "Fast travel to Highway Town bounty board or The Last Resort for empty bottles",
-    "score": null
-   },
-   {
-    "id": "dc489b56408f",
-    "title": "Complete a Daily Operation!",
-    "detail": "Join or start a Daily Ops public team for easier completion",
-    "score": null
-   },
-   {
-    "id": "56b91ede7524",
-    "title": "Craft any Chems",
-    "detail": "Use Chemistry Station; Stimpak Diluted is fastest with minimal ingredients",
-    "score": null
-   },
-   {
-    "id": "6e8c670af3b5",
-    "title": "Destroy a Robot",
-    "detail": "Fast travel to RobCo Research Center for dependable robot spawns",
-    "score": null
-   },
-   {
-    "id": "7765a808ee3b",
-    "title": "Kill a Mole Miner",
-    "detail": "Fast travel to Blackwater Mine where up to 25 Mole Miners spawn",
-    "score": null
-   },
-   {
-    "id": "fc9dfad92fe5",
-    "title": "Scrap a Pipe Gun",
-    "detail": "Craft a low level Pipe Gun at any Weapons Workbench and scrap it",
-    "score": null
-   },
-   {
-    "id": "72f475e1f918",
-    "title": "Scrap junk to produce Aluminum",
-    "detail": "Craft Bulk Aluminum at Tinker's Workbench and scrap it",
-    "score": null
-   },
-   {
-    "id": "0ff3e0b46a79",
-    "title": "Scrap junk to produce Steel",
-    "detail": "Craft Bulk Steel at Tinker's Workbench and scrap it",
-    "score": null
-   },
-   {
-    "id": "8b197c29d4a7",
-    "title": "Complete a Gold Star Daily Challenge!",
-    "detail": "Earn gold star on three separate days by completing any six daily challenges each day",
-    "score": null
-   }
-  ]
+  "period_start": "2026-12-15T12:00:00-05:00",
+  "resets_at": "2026-12-22T12:00:00-05:00",
+  "items": []
  },
  "events": [
   {
@@ -182,8 +121,6 @@
   }
  ],
  "notes": [
-  "No source had today's dailies; showing the last list found.",
-  "No source had this week's weeklies; showing the last list found.",
   "Today's dailies weren't found yet. Sources usually update within an hour or two of the noon Eastern reset."
  ]
 }
