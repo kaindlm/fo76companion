@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:23:52.409664+00:00",
+ "updated": "2026-12-18T01:17:58.350808+00:00",
  "daily": {
   "period_start": "2026-12-17T12:00:00-05:00",
   "resets_at": "2026-12-18T12:00:00-05:00",
@@ -121,6 +121,7 @@
   }
  ],
  "notes": [
+  "No source had today's dailies; showing the last list found.",
   "No source had this week's weeklies; showing the last list found.",
   "Today's dailies weren't found yet. Sources usually update within an hour or two of the noon Eastern reset."
  ]
