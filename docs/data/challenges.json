@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T04:09:31.025675+00:00",
+ "updated": "2026-12-29T22:45:21.338599+00:00",
  "daily": {
-  "period_start": "2026-12-28T12:00:00-05:00",
-  "resets_at": "2026-12-29T12:00:00-05:00",
+  "period_start": "2026-12-29T12:00:00-05:00",
+  "resets_at": "2026-12-30T12:00:00-05:00",
   "items": []
  },
  "weekly": {
-  "period_start": "2026-12-22T12:00:00-05:00",
-  "resets_at": "2026-12-29T12:00:00-05:00",
+  "period_start": "2026-12-29T12:00:00-05:00",
+  "resets_at": "2027-01-05T12:00:00-05:00",
   "items": []
  },
  "events": [
@@ -18,14 +18,6 @@
    "starts": "2026-12-15",
    "ends": "2026-12-29",
    "description": "Fight holiday-themed Scorched enemies and collect festive rewards and gifts."
-  },
-  {
-   "id": "30cf0acd44fe",
-   "name": "Double XP Weekend",
-   "type": "weekend",
-   "starts": "2026-12-24",
-   "ends": "2026-12-28",
-   "description": "Earn double experience points from all activities and combat."
   },
   {
    "id": "b2e764137e8f",
@@ -97,8 +89,6 @@
   }
  ],
  "notes": [
-  "No source had today's dailies; showing the last list found.",
-  "No source had this week's weeklies; showing the last list found.",
   "Today's dailies weren't found yet. Sources usually update within an hour or two of the noon Eastern reset."
  ]
 }
